@@ -8,7 +8,6 @@ Other people had already worked out some of these, and they're credited. Profess
 
 ## Start with these
 
-- **[TIC 456769317](stars/TIC-456769317.md):** two likely giant planets whose dips are changing length
 - **[TIC 252939798](stars/TIC-252939798.md):** probably two planets pulling on each other
 - **[TIC 140215502](stars/TIC-140215502.md):** a likely planet, and maybe a second one
 - **[TIC 207363637](stars/TIC-207363637.md):** a likely planet, and two different telescopes saw its star dim
@@ -16,7 +15,7 @@ Other people had already worked out some of these, and they're credited. Profess
 
 ## Everything else
 
-- **[Candidates](CANDIDATES.md):** 15 stars that hold up well so far.
+- **[Candidates](CANDIDATES.md):** 14 stars that hold up well so far.
 - **[Still being checked](STILL-CHECKING.md):** 20 stars that need more work. Expect these to change.
 - **[Not planets](NOT-PLANETS.md):** 4 stars that turned out to be something else, and how that was found.
 - **[What changed](CHANGES.md):** updates, newest first.

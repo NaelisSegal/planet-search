@@ -22,6 +22,5 @@ These hold up well so far. None is confirmed.
 | [TIC 260908297](stars/TIC-260908297.md) | 6.6 | 19.71 | 20 Jan | too small for a brown dwarf | Salinas 2025 (first dip); A. Claybrook (12 Dec 2026) and A. Anand (25 Dec 2026): the orbit | 7% |
 | [TIC 36541001](stars/TIC-36541001.md) | 11 | 87.27, probable | 9 Feb | third dip starts with stray light; TESS is due to watch the next one | Salinas 2025 (first dip); D. Jütte (Dec 2026): second dip; WINE team weighing it; E. Roske (26 Dec 2026): the third dip and the 87.27 day orbit | 5% |
 | [TIC 97975310](stars/TIC-97975310.md) | 10.6 and 10+ | 94-188 and about 56 |  | two planets seen once each, weights from a fit to public speeds | Salinas 2025 (first dip); two HARPS teams |  |
-| [TIC 456769317](stars/TIC-456769317.md) | giant and giant | 16.92 and 37.62 | 3 Jan (inner) | two giant planet candidates pulling on each other: one set of dips is getting shorter, the other longer | TSTPC 2024 (one dip); [Planet Hunters volunteers](https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess/talk/2112/4190957) mkmyers45, orionlee and exopt (Dec 2026): both planets, their orbits and the changing dips; S. S. Lo: repeats | 13% and 36%, unsteady |
 
 [Back to the front page](README.md)

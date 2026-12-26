@@ -1,6 +1,6 @@
 # How the stars were checked
 
-These are the questions asked of each star. The ones under "Other systems", and TIC 356199125 and TIC 456769317, came from separate searches and had different checks.
+These are the questions asked of each star. The ones under "Other systems", and TIC 356199125, came from separate searches and had different checks.
 
 1. **Has someone already reported it?** ExoFOP, the NASA archive, arXiv, and lists of single dips were searched. A search can miss things.
 2. **Is the dip real?** It was measured again in several versions of the TESS data, and often straight from the pixels.
@@ -9,7 +9,7 @@ These are the questions asked of each star. The ones under "Other systems", and 
 5. **How heavy is it?** Gaia's new data (DR4) and public telescope speeds were checked for a swing of the star. This exposed three pairs of stars, which are not listed here.
 6. **What else could it be?** Each page gives the main doubts.
 
-The key results for seven stars were then measured a second time with separate code. Those were still the same TESS data, so it is not an independent telescope.
+The key results for six stars were then measured a second time with separate code. Those were still the same TESS data, so it is not an independent telescope.
 
 ## False-alarm scores
 

@@ -4,8 +4,6 @@ I looked for planets around other stars, mostly in public data from NASA's TESS 
 
 Each star has its own page with the evidence, the doubts, and credit to anyone who spotted something about it before me.
 
-Other people had already worked out some of these, and they're credited. Professional teams are also studying some of the ones here.
-
 ## Start with these
 
 - **[TIC 252939798](stars/TIC-252939798.md):** probably two planets pulling on each other

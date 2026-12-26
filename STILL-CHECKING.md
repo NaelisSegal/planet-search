@@ -35,14 +35,14 @@ Either a brown dwarf hasn't been ruled out, or too many orbits still fit.
 
 ## Other systems
 
-These came from other searches and have not all had the same checks as the main list: planets whose dips are changing, wobbling stars, and one-off checks.
+These came from other searches and were checked later than the main list: planets whose dips are changing, wobbling stars, and one-off checks.
 
 | Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | Score |
 |---|---|---|---|---|---|---|
-| [TIC 38005437](stars/TIC-38005437.md) |  | 2.12 |  | **brown dwarf candidate, about 56 Jupiters (47-66)**; the weight comes from Gaia, and from the stretching of the star (24-52) | UAN working group on ExoFOP, 2024 (one dip); speeds orbit in Gaia DR4; NASA's pipeline: the 2.116 day dips |  |
-| [TOI-6526.01](stars/TIC-57694405.md) |  | 14.7 |  | dips growing from 2.3 h (2021) to 3.8 h (2026) | TESS team; a Feb 2024 ExoFOP night gave a rough length |  |
-| [TOI-1287.01](stars/TIC-352764091.md) |  | 9.60 to 9.62 |  | spacing between dips has stretched since 2019; something unseen may be tugging | TESS team; flagged for uneven dips by Bayesian Exoplanets (Nov 2026) and K. Pearson (Dec 2026); E. Roske (26 Dec 2026): an unseen body as the cause | 0.6%, unsteady |
-| [LP 816-60](stars/LP-816-60.md) |  | 11.85 |  | a wobble in the star's speed, no dips; at least 2.3 Earth masses if a planet; fails with one telescope alone | an online star list names a planet here, without a source |  |
-| [HD 144628](stars/HD-144628.md) |  | 15.55 |  | a 0.9 m/s wobble, no dips; nearly absent in 2015 | theosteige on GitHub (13 Dec 2026): the same signal, as one to test; E. Roske (26 Dec 2026): the same, with a weight |  |
+| [TIC 38005437](stars/TIC-38005437.md) |  | 2.12 |  | **probably a brown dwarf**, about 56 Jupiters (48-65) from Gaia's speeds, 36 (28-47) from the stretching of the star | UAN working group on ExoFOP, 2024 (one dip); Gaia DR4: the speeds orbit and a lower limit of about 47 Jupiters; NASA's pipeline: the 2.116 day dips; El-Badry et al. 2021: a faint companion star |  |
+| [TOI-6526.01](stars/TIC-57694405.md) |  | 14.7 |  | dips growing, from 2-3 h (2021) to 3.6-4 h (2026) | TESS team; Planet Hunters volunteers marked dips in 2026; Phil Evans (ExoFOP): a May 2025 night that fits the longer length |  |
+| [TOI-1287.01](stars/TIC-352764091.md) |  | 9.60 to 9.63 |  | spacing between dips has stretched since 2019, cause not known | TESS team; flagged for uneven dips by Bayesian Exoplanets (Nov 2026) and K. Pearson (Dec 2026); E. Roske (26 Dec 2026): an unseen body as the cause; Lester et al. 2022: 84% likely to circle the main star; RAVEN (2026): a high-probability planet; Planet Hunters volunteers discussed it from 2019 | 0.1% to 1.3% |
+| [LP 816-60](stars/LP-816-60.md) |  | 11.85 |  | a wobble in the star's speed, steady from 2013 to 2020; at least 2.4 Earth masses if a planet; weaker with one telescope alone | I found no earlier report of this period; a SPIRou team has watched the star since April 2025, data not public yet |  |
+| [HD 144628](stars/HD-144628.md) |  | 15.55 |  | a weak case: a 0.9 m/s wobble the star itself might be making; nearly absent in 2015 | theosteige on GitHub (13 Dec 2026): the same signal, as one to test; E. Roske (26 Dec 2026): the same, with a weight |  |
 
 [Back to the front page](README.md)

@@ -1,6 +1,6 @@
 # How the stars were checked
 
-These are the questions asked of each star. The ones under "Other systems", and TIC 356199125, came from separate searches and had different checks.
+These are the questions asked of each star. The ones under "Other systems" came from separate searches and were checked later. TIC 356199125 also came from a separate search and had different checks.
 
 1. **Has someone already reported it?** ExoFOP, the NASA archive, arXiv, and lists of single dips were searched. A search can miss things.
 2. **Is the dip real?** It was measured again in several versions of the TESS data, and often straight from the pixels.

@@ -1,6 +1,6 @@
 # Still being checked
 
-**These need more work, and what is written here may turn out to be wrong.** A star moves to another page once it is settled, and [What changed](CHANGES.md) says why.
+**These need more work, and what is written here may turn out to be wrong.** A star moves to another page once it is settled.
 
 - Size is in Earth widths. Jupiter is about 11.
 - "18 possible" under orbit means 18 different orbits still fit the dips.

@@ -18,7 +18,7 @@ Either a brown dwarf hasn't been ruled out, or too many orbits still fit.
 | [TIC 24115048](stars/TIC-24115048.md) | 10 | seven, 67.7 to 541.6 | 14 Jan, 15 Apr 03:17 if 90.3, 14 Jul 09:44 if 180.5 or 90.3 | quiet star, no neighbour that matters | TSTPC 2025 (one dip); A. Anand (25 Dec 2026): second dip, in an automatic list |  |
 | [TIC 162031311](stars/TIC-162031311.md) | 11.5 and 8.3 | open |  | probably two planets | UBC planet search, 2025; coracle-us (Oct 2026): two of the six dips |  |
 | [TIC 162033431](stars/TIC-162033431.md) | 5.8 | 18 possible |  | real dips; the two shortest orbits are ruled out | Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list |  |
-| [TIC 100991578](stars/TIC-100991578.md) | 9.3 | 29 possible |  | weight unknown | Salinas 2025 (first dip); being followed |  |
+| [TIC 100991578](stars/TIC-100991578.md) | 9.3 | 29 possible |  | weight unknown | Salinas 2025 (first dip); being followed; Planet Hunters volunteer paulearth (26 Dec 2026): the second dip |  |
 | [TIC 416023266](stars/TIC-416023266.md) | 8.9 | 35 possible |  | unrelated star 7.3 arcsec away | Salinas 2025 (first dip) |  |
 
 ## Unclear

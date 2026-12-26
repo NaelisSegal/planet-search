@@ -4,7 +4,7 @@ I looked for planets around other stars, mostly in public data from NASA's TESS 
 
 Each star has its own page with the evidence, the doubts, and credit to anyone who spotted something about it before me.
 
-I left out most stars where someone else had already worked out the main result. Professional teams are also studying some of the ones here.
+Other people had already worked out some of these, and they're credited. Professional teams are also studying some of the ones here.
 
 ## Start with these
 

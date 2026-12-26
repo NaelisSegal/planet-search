@@ -8,7 +8,7 @@ Each of these looked like a planet at first. The pages say what gave it away.
 
 | Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | Score |
 |---|---|---|---|---|---|---|
-| [TIC 139409215](stars/TIC-139409215.md) |  |  |  | a neighbour 4.1 arcsec away is an eclipsing pair | TSTPC 2022 |  |
+| [TIC 139409215](stars/TIC-139409215.md) |  |  |  | a neighbour 4.1 arcsec away is an eclipsing pair | TSTPC 2022; Planet Hunters volunteer orionlee (Jan 2023): the nearby pair as the likely source |  |
 | [TIC 411340162](stars/TIC-411340162.md) |  |  |  | red dwarf pair 0.38 arcsec from the star | TSTPC 2025 |  |
 | [TIC 9844069](stars/TIC-9844069.md) | 17-20 | 22 possible |  | most likely a small star; too wide for a planet | Hawthorn 2024 (two dips) |  |
 | [TOI-4345.01](stars/TIC-469791892.md) |  | 12.89 |  | dips of 2019-20 are gone in 2023-26; a steady planet is ruled out | TESS team |  |

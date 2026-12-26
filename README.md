@@ -25,4 +25,4 @@ Please open an issue, especially if I've missed someone who reported something f
 
 ## Licence
 
-[CC BY 4.0](LICENSE): use anything here, as long as you credit this repo and link to it.
+[CC BY 4.0](LICENSE)

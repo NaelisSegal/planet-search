@@ -48,6 +48,7 @@ A star with something going round it moves in a tiny circle on the sky, and the 
 | [HIP 42042](stars/TIC-185099888.md) | 3.2 | 1,320 | bright star; twin less likely, not ruled out | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [HIP 64527](stars/TIC-313452324.md) | 7 to 12 | 1,218 | bright star; twin unlikely from its brightness | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [HIP 72505](stars/TIC-349312336.md) | 6 to 18 | 870 to 1,240 | wobble found twice with separate code; not in Gaia's orbit lists | I found no earlier report |
+| [HIP 15834](stars/TIC-144522711.md) | about 8 to 9 (7 to 13) | 1,089 | not two equal stars; a longer orbit and a brown dwarf are still possible | Gaia DR4: the orbit. I found nobody calling it a planet |
 
 ### Unclear
 
@@ -58,8 +59,6 @@ The wobbles are real, but it is not clear what makes them. For most, two nearly 
 | [HD 88976](stars/TIC-73118372.md) | about 11 (9 to 12) | 1,148 | **not a twin star:** its pulses would arrive minutes early and late, and they keep time to seconds | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 238043609](stars/TIC-238043609.md) | 11.2 | 596 | red dwarf with a very strong wobble | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 375872590](stars/TIC-375872590.md) | about 6 to 8 | 1,455 | red dwarf; wide companion star; weight depends on the shape of the orbit | Gaia DR4: the orbit. I found nobody calling it a planet |
-| [TIC 78791361](stars/TIC-78791361.md) | 7.4 | 652 | red dwarf; wide companion star | Gaia DR4: the orbit. I found nobody calling it a planet |
-| [TIC 372082640](stars/TIC-372082640.md) | 5.8 | 622 | wide companion star; spotty star that spins in about 3.6 days | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 366039347](stars/TIC-366039347.md) | 4.6 | 1,325 | wide companion star; line test cannot tell | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 332775438](stars/TIC-332775438.md) | 3.2 | 1,518 | steady speed, but no line width to test | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 20491723](stars/TIC-20491723.md) | 5.1 | 1,372 | the weakest entry in Gaia's own scores | Gaia DR4: the orbit. I found nobody calling it a planet |

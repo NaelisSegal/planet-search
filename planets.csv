@@ -5,7 +5,7 @@ TIC 140215502,,strong,6.2,"148.66 (or 297, 99, 74)",18 Jan 21:03 if 148.66 or 74
 TIC 455238504,,strong,11.8,47 possible,TESS is watching until mid January,public speeds rule out a star,"WINE team, being followed",,
 TIC 44024153,,strong,9.3,"28.84, likely",25 Jan 09:44,orbit rests on two Gaia visits,TSTPC 2025 (first dip); D. Jütte (Dec 2026): second dip,4% (18% without sharp image),
 TIC 97975310,,strong,10.6 and 10+,94-188 and about 56,,"two planets seen once each, weights from a fit to public speeds",Salinas 2025 (first dip); two HARPS teams,,
-TIC 147671540,,strong,,439,,nearby red dwarf; passes the twin star test,Gaia DR4: the orbit. I found nobody calling it a planet,,3.7
+TIC 147671540,,strong,,439,,"nearby red dwarf; lines and speed point to a single star, but Gaia's own planet score is under 1%",Gaia DR4: the orbit. I found nobody calling it a planet,,3.7
 TIC 48304182,KIC 11229395,"good, open",10.6,32.576,19 Jan 19:25,ten dips; weight unknown,Salinas 2025 (first dip),4% (11% with a neighbour kept in),
 TIC 119362383,,"good, open",11.7,62.862,1 Mar 03:05,not a star (under 84 Jupiters),TSTPC 2024 (one dip),3%,
 TIC 233096001,,"good, open",7.3,"315, 394, 788 or 1576","25 Jun 08:45 if 394, 12 Sep 03:58 if 315",dips too short for a round orbit,"Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list",,
@@ -28,11 +28,10 @@ TIC 138210252,,"good, open",,"1,598",,"narrow lines, so probably a single star; 
 TIC 185099888,HIP 42042,"good, open",,"1,320",,"bright star; twin less likely, not ruled out",Gaia DR4: the orbit. I found nobody calling it a planet,,3.2
 TIC 313452324,HIP 64527,"good, open",,"1,218",,bright star; twin unlikely from its brightness,Gaia DR4: the orbit. I found nobody calling it a planet,,7 to 12
 TIC 349312336,HIP 72505,"good, open",,"870 to 1,240",,wobble found twice with separate code; not in Gaia's orbit lists,I found no earlier report,,6 to 18
+TIC 144522711,HIP 15834,"good, open",,"1,089",,not two equal stars; a longer orbit and a brown dwarf are still possible,Gaia DR4: the orbit. I found nobody calling it a planet,,about 8 to 9 (7 to 13)
 TIC 73118372,HD 88976,unclear,,"1,148",,"not a twin star: its pulses would arrive minutes early and late, and they keep time to seconds",Gaia DR4: the orbit. I found nobody calling it a planet,,about 11 (9 to 12)
 TIC 238043609,,unclear,,596,,red dwarf with a very strong wobble,Gaia DR4: the orbit. I found nobody calling it a planet,,11.2
 TIC 375872590,,unclear,,"1,455",,red dwarf; wide companion star; weight depends on the shape of the orbit,Gaia DR4: the orbit. I found nobody calling it a planet,,about 6 to 8
-TIC 78791361,,unclear,,652,,red dwarf; wide companion star,Gaia DR4: the orbit. I found nobody calling it a planet,,7.4
-TIC 372082640,,unclear,,622,,wide companion star; spotty star that spins in about 3.6 days,Gaia DR4: the orbit. I found nobody calling it a planet,,5.8
 TIC 366039347,,unclear,,"1,325",,wide companion star; line test cannot tell,Gaia DR4: the orbit. I found nobody calling it a planet,,4.6
 TIC 332775438,,unclear,,"1,518",,"steady speed, but no line width to test",Gaia DR4: the orbit. I found nobody calling it a planet,,3.2
 TIC 20491723,,unclear,,"1,372",,the weakest entry in Gaia's own scores,Gaia DR4: the orbit. I found nobody calling it a planet,,5.1
@@ -48,3 +47,5 @@ TIC 57694405,TOI-6526.01,other,,14.7,,"dips growing, from 2-3 h (2021) to 3.6-4 
 TIC 411340162,,not a planet,,,,red dwarf pair 0.38 arcsec from the star,TSTPC 2025,,
 TIC 9844069,,not a planet,17-20,22 possible,,most likely a small star; too wide for a planet,Hawthorn 2024 (two dips),,
 TIC 469791892,TOI-4345.01,not a planet,,12.89,,dips of 2019-20 are gone in 2023-26; a steady planet is ruled out,TESS team,,
+TIC 372082640,,not a planet,,,,"two stars, going round each other every 3.29 days; the 622 day wobble was a false echo of that",Gaia DR4: both orbits,,
+TIC 78791361,,not a planet,,671,,"probably two stars, not proven: it is too bright for one",Gaia DR4: the orbit,,

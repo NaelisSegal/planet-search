@@ -13,8 +13,8 @@ Each star has its own page with the evidence, the doubts, and credit to anyone w
 ## Everything else
 
 - **[Candidates](CANDIDATES.md):** 7 stars that hold up well so far.
-- **[Still being checked](STILL-CHECKING.md):** 39 stars that need more work. Expect these to change.
-- **[Not planets](NOT-PLANETS.md):** 3 stars that turned out to be something else, and how that was found.
+- **[Still being checked](STILL-CHECKING.md):** 38 stars that need more work. Expect these to change.
+- **[Not planets](NOT-PLANETS.md):** 5 stars that are something else, or very probably are, and how that was found.
 - [How the checks work](METHOD.md), and [every star in one file](planets.csv).
 
 ## Found a mistake?

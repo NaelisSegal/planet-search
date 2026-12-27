@@ -7,13 +7,13 @@ Each star has its own page with the evidence, the doubts, and credit to anyone w
 ## Some interesting ones
 
 - **[TIC 140215502](stars/TIC-140215502.md):** a likely planet, and maybe a second one
-- **[TIC 234442708](stars/TIC-234442708.md):** a likely planet that passes the [TRICERATOPS false-alarm test](METHOD.md#false-alarm-scores)
 - **[TIC 147671540](stars/TIC-147671540.md):** a nearby red dwarf that wobbles as if a giant planet is going round it
+- **[TOI-6526.01](stars/TIC-57694405.md):** its dips last much longer than they did in 2019, so something unseen may be tilting its orbit
 
 ## Everything else
 
-- **[Candidates](CANDIDATES.md):** 8 stars that hold up well so far.
-- **[Still being checked](STILL-CHECKING.md):** 40 stars that need more work. Expect these to change.
+- **[Candidates](CANDIDATES.md):** 7 stars that hold up well so far.
+- **[Still being checked](STILL-CHECKING.md):** 39 stars that need more work. Expect these to change.
 - **[Not planets](NOT-PLANETS.md):** 3 stars that turned out to be something else, and how that was found.
 - [How the checks work](METHOD.md), and [every star in one file](planets.csv).
 

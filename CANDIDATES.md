@@ -21,6 +21,5 @@ A star with something going round it moves in a tiny circle on the sky, and the 
 
 | Star | Weight (Jupiters) | Orbit (days) | What we know | Reported before by |
 |---|---|---|---|---|
-| [TIC 147671540](stars/TIC-147671540.md) | 3.7 | 439 | nearby red dwarf; lines and speed point to a single star, but Gaia's own planet score is under 1% | Gaia DR4: the orbit. I found nobody calling it a planet |
 
 [Back to the front page](README.md)

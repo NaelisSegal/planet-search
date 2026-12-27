@@ -1,6 +1,6 @@
 # Planet search
 
-I looked for planets around other stars in public data, mainly from two space telescopes: NASA's TESS and ESA's Gaia. More than half of these stars already had a transit reported by someone else: a small dip in the star's light when something passes in front of it. I looked for more dips, and tried to work out the orbit and what the object is. Others came from wobbles: the star itself moves a little as something goes round it. Most of those are in data from the Gaia telescope. The analysis was done with AI (Claude).
+I looked for planets around other stars in public data, mostly from NASA's TESS space telescope. More than half of these stars already had a transit reported by someone else: a small dip in the star's light when something passes in front of it. I looked for more dips, and tried to work out the orbit and what the object is. Others came from wobbles: the star itself moves a little as something goes round it. Most of those are in data from ESA's Gaia telescope. The analysis was done with AI (Claude).
 
 Each star has its own page with the evidence, the doubts, and credit to anyone who spotted something about it before me.
 

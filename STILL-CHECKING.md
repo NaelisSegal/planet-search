@@ -42,7 +42,7 @@ A star with something going round it moves in a tiny circle on the sky, and the 
 
 | Star | Weight (Jupiters) | Orbit (days) | What we know | Reported before by |
 |---|---|---|---|---|
-| [TIC 84886519](stars/TIC-84886519.md) | 3.2 | 917 | very solid wobble; twin star test not possible | Gaia DR4: the orbit. I found nobody calling it a planet |
+| [TIC 84886519](stars/TIC-84886519.md) | 3.3 | 917 | very solid wobble, but the star is bright for one, so it may be two | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [HIP 64527](stars/TIC-313452324.md) | 7 to 12 | 1,218 | bright star; twin unlikely from its brightness | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [HIP 72505](stars/TIC-349312336.md) | 6 to 18 | 870 to 1,240 | wobble found twice with separate code; not in Gaia's orbit lists | I found no earlier report |
 | [HIP 15834](stars/TIC-144522711.md) | about 8 to 9 (7 to 13) | 1,089 | not two equal stars; a longer orbit and a brown dwarf are still possible | Gaia DR4: the orbit. I found nobody calling it a planet |
@@ -54,13 +54,13 @@ The wobbles are real, but it is not clear what makes them. For most, two nearly 
 | Star | Weight (Jupiters) | Orbit (days) | What we know | Reported before by |
 |---|---|---|---|---|
 | [HD 88976](stars/TIC-73118372.md) | about 11 (9 to 12) | 1,148 | **not a twin star:** its pulses would arrive minutes early and late, and they keep time to seconds | Gaia DR4: the orbit. I found nobody calling it a planet |
-| [TIC 238043609](stars/TIC-238043609.md) | 11.2 | 596 | red dwarf with a very strong wobble | Gaia DR4: the orbit. I found nobody calling it a planet |
-| [TIC 375872590](stars/TIC-375872590.md) | about 6 to 8 | 1,455 | red dwarf; wide companion star; weight depends on the shape of the orbit | Gaia DR4: the orbit. I found nobody calling it a planet |
-| [TIC 20491723](stars/TIC-20491723.md) | 5.1 | 1,372 | the weakest entry in Gaia's own scores | Gaia DR4: the orbit. I found nobody calling it a planet |
-| [TIC 350444413](stars/TIC-350444413.md) | 9.8 | 1,910 | orbit about as long as Gaia's data, so poorly known | Gaia DR4: the orbit. I found nobody calling it a planet; Planet Hunters volunteer pcris (May 2019): one possible dip, not checked here |
-| [TIC 257527144](stars/TIC-257527144.md) | 6.4 | 1,172 | faint red dwarf; my orbit and Gaia's agree only roughly | Gaia DR4: the orbit. I found nobody calling it a planet |
-| [TIC 51637701](stars/TIC-51637701.md) | 11.2 | 1,230 | faint red dwarf | Gaia DR4: the orbit. I found nobody calling it a planet |
-| [TIC 258975320](stars/TIC-258975320.md) | 9.3 | 1,326 | faint red dwarf | Gaia DR4: the orbit. I found nobody calling it a planet |
+| [TIC 238043609](stars/TIC-238043609.md) | about 12 | 596 | very clear wobble, but too bright for one star; two stars is the better guess | Gaia DR4: the orbit. I found nobody calling it a planet |
+| [TIC 375872590](stars/TIC-375872590.md) | about 7 (6 to 11) | 1,455 | rather bright for one star; two stars is the better guess | Gaia DR4: the orbit. I found nobody calling it a planet |
+| [TIC 20491723](stars/TIC-20491723.md) | about 5 (4 to 9) | 1,372 | real wobble, but the orbit depends on which data are used | Gaia DR4: the orbit. I found nobody calling it a planet |
+| [TIC 350444413](stars/TIC-350444413.md) | about 10 | 1,900 or longer | full orbit not seen yet; Gaia's own planet score is 0% | Gaia DR4: the orbit. I found nobody calling it a planet; Planet Hunters volunteer pcris (May 2019): one possible dip, unrelated to the wobble |
+| [TIC 257527144](stars/TIC-257527144.md) | about 8 (5 to 13) | 1,172 | faint red dwarf; loose orbit, and may be two stars | Gaia DR4: the orbit. I found nobody calling it a planet |
+| [TIC 51637701](stars/TIC-51637701.md) | about 10 (8 to 15) | 1,230 | faint red dwarf; brightness fits one star, but no second test | Gaia DR4: the orbit. I found nobody calling it a planet |
+| [TIC 258975320](stars/TIC-258975320.md) | about 11 (8 to 17) | 1,326 | faint red dwarf; too bright for one star, so may be two | Gaia DR4: the orbit. I found nobody calling it a planet |
 
 ## Other systems
 

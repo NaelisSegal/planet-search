@@ -21,18 +21,18 @@ TIC 424697634,,unclear,12.5,140.55,16 Jan 18:12,may be on a hidden companion sta
 TIC 326808653,,unclear,11,22 possible,,second star 1.6 arcsec away,"Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list",,
 TIC 290948843,,unclear,3.5,26 possible,,red dwarf 2.8 arcsec away,TSTPC 2025,,
 TIC 9939655,,unclear,,open,,"dips too short, leaning no",Salinas 2025 (first dip),,
-TIC 84886519,,"good, open",,917,,very solid wobble; twin star test not possible,Gaia DR4: the orbit. I found nobody calling it a planet,,3.2
+TIC 84886519,,"good, open",,917,,"very solid wobble, but the star is bright for one, so it may be two",Gaia DR4: the orbit. I found nobody calling it a planet,,3.3
 TIC 313452324,HIP 64527,"good, open",,"1,218",,bright star; twin unlikely from its brightness,Gaia DR4: the orbit. I found nobody calling it a planet,,7 to 12
 TIC 349312336,HIP 72505,"good, open",,"870 to 1,240",,wobble found twice with separate code; not in Gaia's orbit lists,I found no earlier report,,6 to 18
 TIC 144522711,HIP 15834,"good, open",,"1,089",,not two equal stars; a longer orbit and a brown dwarf are still possible,Gaia DR4: the orbit. I found nobody calling it a planet,,about 8 to 9 (7 to 13)
 TIC 73118372,HD 88976,unclear,,"1,148",,"not a twin star: its pulses would arrive minutes early and late, and they keep time to seconds",Gaia DR4: the orbit. I found nobody calling it a planet,,about 11 (9 to 12)
-TIC 238043609,,unclear,,596,,red dwarf with a very strong wobble,Gaia DR4: the orbit. I found nobody calling it a planet,,11.2
-TIC 375872590,,unclear,,"1,455",,red dwarf; wide companion star; weight depends on the shape of the orbit,Gaia DR4: the orbit. I found nobody calling it a planet,,about 6 to 8
-TIC 20491723,,unclear,,"1,372",,the weakest entry in Gaia's own scores,Gaia DR4: the orbit. I found nobody calling it a planet,,5.1
-TIC 350444413,,unclear,,"1,910",,"orbit about as long as Gaia's data, so poorly known","Gaia DR4: the orbit. I found nobody calling it a planet; Planet Hunters volunteer pcris (May 2019): one possible dip, not checked here",,9.8
-TIC 257527144,,unclear,,"1,172",,faint red dwarf; my orbit and Gaia's agree only roughly,Gaia DR4: the orbit. I found nobody calling it a planet,,6.4
-TIC 51637701,,unclear,,"1,230",,faint red dwarf,Gaia DR4: the orbit. I found nobody calling it a planet,,11.2
-TIC 258975320,,unclear,,"1,326",,faint red dwarf,Gaia DR4: the orbit. I found nobody calling it a planet,,9.3
+TIC 238043609,,unclear,,596,,"very clear wobble, but too bright for one star; two stars is the better guess",Gaia DR4: the orbit. I found nobody calling it a planet,,about 12
+TIC 375872590,,unclear,,"1,455",,rather bright for one star; two stars is the better guess,Gaia DR4: the orbit. I found nobody calling it a planet,,about 7 (6 to 11)
+TIC 20491723,,unclear,,"1,372",,"real wobble, but the orbit depends on which data are used",Gaia DR4: the orbit. I found nobody calling it a planet,,about 5 (4 to 9)
+TIC 350444413,,unclear,,"1,900 or longer",,full orbit not seen yet; Gaia's own planet score is 0%,"Gaia DR4: the orbit. I found nobody calling it a planet; Planet Hunters volunteer pcris (May 2019): one possible dip, unrelated to the wobble",,about 10
+TIC 257527144,,unclear,,"1,172",,"faint red dwarf; loose orbit, and may be two stars",Gaia DR4: the orbit. I found nobody calling it a planet,,about 8 (5 to 13)
+TIC 51637701,,unclear,,"1,230",,"faint red dwarf; brightness fits one star, but no second test",Gaia DR4: the orbit. I found nobody calling it a planet,,about 10 (8 to 15)
+TIC 258975320,,unclear,,"1,326",,"faint red dwarf; too bright for one star, so may be two",Gaia DR4: the orbit. I found nobody calling it a planet,,about 11 (8 to 17)
 TIC 38005437,,other,,2.1161,,"probably a brown dwarf, about 56 Jupiters (48-65) from Gaia's speeds, 36 (28-47) from the stretching of the star","UAN working group on ExoFOP, 2024 (one dip); Gaia DR4: the speeds orbit and a lower limit of about 47 Jupiters; NASA's pipeline: the 2.116 day dips; El-Badry et al. 2021: a faint companion star",,
 TIC 422451821,,other,,"1,756",,"probably a brown dwarf, about 16 to 19 Jupiters from the star's wobble; its pulses rule out two equal stars",Gaia DR4: the orbit,,
 TIC 57694405,TOI-6526.01,other,,14.7,,"dips growing, from 2-3 h (2021) to 3.6-4 h (2026)",TESS team; Planet Hunters volunteers marked dips in 2026; Phil Evans (ExoFOP): a May 2025 night that fits the longer length,,

@@ -1,39 +1,52 @@
-tic,other_name,group,size_earths,orbit_days,next_dip_ut_2027,what_we_know,reported_before_by,false_alarm_score
-TIC 308211363,,strong,11.0,41.49,6 Feb 16:08,1.25 Jupiters from public speeds; stretched orbit,"WINE team, who have been weighing it; D. Jütte (Dec 2026): linked the first two dips",1.4%
-TIC 394340183,,strong,12,72.44,11 Jan 23:00 ±4 h,1.7 Jupiters from public speeds; dips hours off beat,Hawthorn 2024; TSTPC; several teams weighing it,
-TIC 140215502,,strong,6.2,"148.66 (or 297, 99, 74)",18 Jan 21:03 if 148.66 or 74,three dips on one clock; weighs under about 150 Earths; maybe a second planet,"S32 dip on ExoFOP 2021; Hawthorn 2024 (S5 and S32 dips as a pair); two teams follow it at 146.78 d; coracle-us (Oct 2026): the S87 and S107 dips and these orbits, as one option",5-8%
-TIC 13093071,,strong,10.3,"21 possible, 80.1 first",20 Jan 13:27 if 80.1,under 3 Jupiters,WINE team; mason on ExoFOP (May 2026): second dip; E. Roske (26 Dec 2026): 80.09 days as the likeliest orbit,
-TIC 455238504,,strong,11.8,47 possible,TESS is watching until mid January,public speeds rule out a star,"WINE team, being followed",
-TIC 356199125,,strong,6.4,"82.4, drifting",about 17 Feb,seven dips that run up to 4.6 h early or late and are getting shorter; probably a second planet tugging,"TSTPC 2025 (one dip); D. Jütte (Dec 2026): all seven dips, the orbit and the shifting times","5%, unsteady"
-TIC 252939798,,strong,11 and 8.5,38.59 and probably 19.37,"2 Jan 13:10 ±3 h, 3 Jan 16:20 ±6 h if inner is 19.37",probably two planets pulling on each other,"TSTPC 2022 (first dip); [Planet Hunters volunteers](https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess/talk/2112/2812370) mase22, orionlee and Snake.Slayer.Indi (Feb 2023): all six dips in two sets, the 38.6 day orbit and the idea of two planets; arXiv 2610.24882","17% and 31%, unsteady"
-TIC 149965576,,strong,11,43.20 on average,31 Jan 17:00 ±3 h,"five dips, 1-2 h off beat","Salinas 2025 (first dip); a FEROS team follows it; A. Anand (25 Dec 2026): three dips; E. Roske (26 Dec 2026): all five dips, the orbit, the uneven timing and the unseen second planet",1.3%
-TIC 234442708,,strong,5.4,41.757,3 Jan 21:33,"bright calm star, four dips, under 29 Jupiters","TSTPC, Aug 2025 (one dip); A. Anand (25 Dec 2026): the same four dips and orbit",0.2%
-TIC 207363637,,strong,7.6-8,34.754,19 Jan 17:36,four dips on one clock,Salinas 2025 (first dip); A. Claybrook (12 Dec 2026): the 34.75 day orbit; M. Gümüş (20 Dec 2026) and A. Anand (25 Dec 2026): more dips and possible orbits,10%
-TIC 44024153,,strong,9.3,"28.84, likely",25 Jan 09:44,orbit rests on two Gaia visits,TSTPC 2025 (first dip); D. Jütte (Dec 2026): second dip,4% (18% without sharp image)
-TIC 260908297,,strong,6.6,19.706,20 Jan 15:33,too small for a brown dwarf,Salinas 2025 (first dip); A. Claybrook (12 Dec 2026) and A. Anand (25 Dec 2026): the orbit,7%
-TIC 36541001,,strong,11,"87.27, probable",9 Feb 19:10,third dip starts with stray light; TESS is due to watch the next one,Salinas 2025 (first dip); D. Jütte (Dec 2026): second dip; WINE team weighing it; E. Roske (26 Dec 2026): the third dip and the 87.27 day orbit,5%
-TIC 97975310,,strong,10.6 and 10+,94-188 and about 56,,"two planets seen once each, weights from a fit to public speeds",Salinas 2025 (first dip); two HARPS teams,
-TIC 48304182,KIC 11229395,"good, open",10.6,32.576,19 Jan 19:25,ten dips; weight unknown,Salinas 2025 (first dip),4% (11% with a neighbour kept in)
-TIC 119362383,,"good, open",11.7,62.862,1 Mar 03:05,not a star (under 84 Jupiters),TSTPC 2024 (one dip),3%
-TIC 233096001,,"good, open",7.3,"315, 394, 788 or 1576","25 Jun 08:45 if 394, 12 Sep 03:58 if 315",dips too short for a round orbit,"Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list",
-TIC 24115048,,"good, open",10,"seven, 67.7 to 541.6","14 Jan 20:50, 15 Apr 03:17 if 90.3, 14 Jul 09:44 if 180.5 or 90.3","quiet star, no neighbour that matters","TSTPC 2025 (one dip); A. Anand (25 Dec 2026): second dip, in an automatic list",
-TIC 162031311,,"good, open",11.5 and 8.3,open,,probably two planets,"UBC planet search, 2025; coracle-us (Oct 2026): two of the six dips",
-TIC 162033431,,"good, open",5.8,18 possible,,real dips; the two shortest orbits are ruled out,"Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list",
-TIC 100991578,,"good, open",9.3,29 possible,,weight unknown,Salinas 2025 (first dip); being followed; Planet Hunters volunteer paulearth (26 Dec 2026): the second dip,
-TIC 416023266,,"good, open",8.9,35 possible,,unrelated star 7.3 arcsec away,Salinas 2025 (first dip),
-TIC 123763494,,unclear,11-15,24.095,20 Jan 23:39,"ten dips on one clock, but V-shaped; tests favour a pair of stars","Hawthorn 2024 (two dips); coracle-us (Oct 2026): a third dip, and twice this orbit, in an unchecked list; A. Anand (25 Dec 2026): 48.19 or 24.10 days",93%
-TIC 357098189,,unclear,10-13,268 or 1341,11 Sep 20:52,dips far too short; may be two unrelated events,TSTPC 2025 (one dip),
-TIC 424697634,,unclear,12.5,140.55,16 Jan 18:12,may be on a hidden companion star,TSTPC 2025 (one dip); Planet Hunters volunteers (2022): a nearby eclipsing pair,
-TIC 343839315,,unclear,10-11,"22.6, 33.9 or 67.7","12 Jan 21:44 if 22.6, 24 Jan 04:40 if 33.9",hidden close star likely,"Salinas 2025 (first dip); A. Claybrook (12 Dec 2026): all three dips and 22.58 days, later withdrawn; Planet Hunters volunteers paulearth and Volux (Dec 2026): all three dips and the possible orbits",
-TIC 326808653,,unclear,11,22 possible,,second star 1.6 arcsec away,"Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list",
-TIC 290948843,,unclear,3.5,26 possible,,red dwarf 2.8 arcsec away,TSTPC 2025,
-TIC 9939655,,unclear,,open,,"dips too short, leaning no",Salinas 2025 (first dip),
-TIC 38005437,,other,,2.1161,,"probably a brown dwarf, about 56 Jupiters (48-65) from Gaia's speeds, 36 (28-47) from the stretching of the star","UAN working group on ExoFOP, 2024 (one dip); Gaia DR4: the speeds orbit and a lower limit of about 47 Jupiters; NASA's pipeline: the 2.116 day dips; El-Badry et al. 2021: a faint companion star",
-TIC 57694405,TOI-6526.01,other,,14.7,,"dips growing, from 2-3 h (2021) to 3.6-4 h (2026)",TESS team; Planet Hunters volunteers marked dips in 2026; Phil Evans (ExoFOP): a May 2025 night that fits the longer length,
-TIC 352764091,TOI-1287.01,other,,9.60 to 9.63,,"spacing between dips has stretched since 2019, cause not known",TESS team; flagged for uneven dips by Bayesian Exoplanets (Nov 2026) and K. Pearson (Dec 2026); E. Roske (26 Dec 2026): an unseen body as the cause; Lester et al. 2022: 84% likely to circle the main star; RAVEN (2026): a high-probability planet; Planet Hunters volunteers discussed it from 2019,0.1% to 1.3%
-,LP 816-60,other,,11.85,,"a wobble in the star's speed, steady from 2013 to 2020; at least 2.4 Earth masses if a planet; weaker with one telescope alone","I found no earlier report of this period; a SPIRou team has watched the star since April 2025, data not public yet",
-,HD 144628,other,,15.55,,a weak case: a 0.9 m/s wobble the star itself might be making; nearly absent in 2015,"theosteige on GitHub (13 Dec 2026): the same signal, as one to test; E. Roske (26 Dec 2026): the same, with a weight",
-TIC 139409215,,not a planet,,,,a neighbour 4.1 arcsec away is an eclipsing pair,TSTPC 2022; Planet Hunters volunteer orionlee (Jan 2023): the nearby pair as the likely source,
-TIC 411340162,,not a planet,,,,red dwarf pair 0.38 arcsec from the star,TSTPC 2025,
-TIC 9844069,,not a planet,17-20,22 possible,,most likely a small star; too wide for a planet,Hawthorn 2024 (two dips),
-TIC 469791892,TOI-4345.01,not a planet,,12.89,,dips of 2019-20 are gone in 2023-26; a steady planet is ruled out,TESS team,
+tic,other_name,group,size_earths,orbit_days,next_dip_ut_2027,what_we_know,reported_before_by,false_alarm_score,weight_jupiters
+TIC 308211363,,strong,11.0,41.49,6 Feb 16:08,1.25 Jupiters from public speeds; stretched orbit,"WINE team, who have been weighing it; D. Jütte (Dec 2026): linked the first two dips",1.4%,
+TIC 394340183,,strong,12,72.44,11 Jan 23:00 ±4 h,1.7 Jupiters from public speeds; dips hours off beat,Hawthorn 2024; TSTPC; several teams weighing it,,
+TIC 140215502,,strong,6.2,"148.66 (or 297, 99, 74)",18 Jan 21:03 if 148.66 or 74,three dips on one clock; weighs under about 150 Earths; maybe a second planet,"S32 dip on ExoFOP 2021; Hawthorn 2024 (S5 and S32 dips as a pair); two teams follow it at 146.78 d; coracle-us (Oct 2026): the S87 and S107 dips and these orbits, as one option",5-8%,
+TIC 455238504,,strong,11.8,47 possible,TESS is watching until mid January,public speeds rule out a star,"WINE team, being followed",,
+TIC 234442708,,strong,5.4,41.757,3 Jan 21:33,"bright calm star, four dips, under 29 Jupiters","TSTPC, Aug 2025 (one dip); A. Anand (25 Dec 2026): the same four dips and orbit",0.2%,
+TIC 44024153,,strong,9.3,"28.84, likely",25 Jan 09:44,orbit rests on two Gaia visits,TSTPC 2025 (first dip); D. Jütte (Dec 2026): second dip,4% (18% without sharp image),
+TIC 97975310,,strong,10.6 and 10+,94-188 and about 56,,"two planets seen once each, weights from a fit to public speeds",Salinas 2025 (first dip); two HARPS teams,,
+TIC 147671540,,strong,,439,,nearby red dwarf; passes the twin star test,Gaia DR4: the orbit. I found nobody calling it a planet,,3.7
+TIC 48304182,KIC 11229395,"good, open",10.6,32.576,19 Jan 19:25,ten dips; weight unknown,Salinas 2025 (first dip),4% (11% with a neighbour kept in),
+TIC 119362383,,"good, open",11.7,62.862,1 Mar 03:05,not a star (under 84 Jupiters),TSTPC 2024 (one dip),3%,
+TIC 233096001,,"good, open",7.3,"315, 394, 788 or 1576","25 Jun 08:45 if 394, 12 Sep 03:58 if 315",dips too short for a round orbit,"Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list",,
+TIC 24115048,,"good, open",10,"seven, 67.7 to 541.6","14 Jan 20:50, 15 Apr 03:17 if 90.3, 14 Jul 09:44 if 180.5 or 90.3","quiet star, no neighbour that matters","TSTPC 2025 (one dip); A. Anand (25 Dec 2026): second dip, in an automatic list",,
+TIC 162031311,,"good, open",11.5 and 8.3,open,,probably two planets,"UBC planet search, 2025; coracle-us (Oct 2026): two of the six dips",,
+TIC 162033431,,"good, open",5.8,18 possible,,real dips; the two shortest orbits are ruled out,"Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list",,
+TIC 100991578,,"good, open",9.3,29 possible,,weight unknown,Salinas 2025 (first dip); being followed; Planet Hunters volunteer paulearth (26 Dec 2026): the second dip,,
+TIC 416023266,,"good, open",8.9,35 possible,,unrelated star 7.3 arcsec away,Salinas 2025 (first dip),,
+TIC 233297754,HIP 98645,"good, open",2.7 or 4,70.94,13 Jan 06:00,five dips on one clock; a companion star 1.7 arcsec away could be the one that dims,I found no earlier report of the dips,,
+TIC 271537520,KIC 6960377,unclear,1.3,12.86,,"tiny dips in four years of Kepler data, only just stronger than chance",I found no earlier report,,
+TIC 123763494,,unclear,11-15,24.095,20 Jan 23:39,"ten dips on one clock, but V-shaped; tests favour a pair of stars","Hawthorn 2024 (two dips); coracle-us (Oct 2026): a third dip, and twice this orbit, in an unchecked list; A. Anand (25 Dec 2026): 48.19 or 24.10 days",93%,
+TIC 357098189,,unclear,10-13,268 or 1341,11 Sep 20:52,dips far too short; may be two unrelated events,TSTPC 2025 (one dip),,
+TIC 424697634,,unclear,12.5,140.55,16 Jan 18:12,may be on a hidden companion star,TSTPC 2025 (one dip); Planet Hunters volunteers (2022): a nearby eclipsing pair,,
+TIC 326808653,,unclear,11,22 possible,,second star 1.6 arcsec away,"Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list",,
+TIC 290948843,,unclear,3.5,26 possible,,red dwarf 2.8 arcsec away,TSTPC 2025,,
+TIC 9939655,,unclear,,open,,"dips too short, leaning no",Salinas 2025 (first dip),,
+TIC 84886519,,"good, open",,917,,very solid wobble; twin star test not possible,Gaia DR4: the orbit. I found nobody calling it a planet,,3.2
+TIC 66781781,,"good, open",,"1,659",,"narrow lines, so probably a single star; orbit good to about 240 days",Gaia DR4: the orbit. I found nobody calling it a planet,,5.7
+TIC 138210252,,"good, open",,"1,598",,"narrow lines, so probably a single star; orbit good to about 270 days",Gaia DR4: the orbit. I found nobody calling it a planet,,7.6
+TIC 185099888,HIP 42042,"good, open",,"1,320",,"bright star; twin less likely, not ruled out",Gaia DR4: the orbit. I found nobody calling it a planet,,3.2
+TIC 313452324,HIP 64527,"good, open",,"1,218",,bright star; twin unlikely from its brightness,Gaia DR4: the orbit. I found nobody calling it a planet,,7 to 12
+TIC 349312336,HIP 72505,"good, open",,"870 to 1,240",,wobble found twice with separate code; not in Gaia's orbit lists,I found no earlier report,,6 to 18
+TIC 73118372,HD 88976,unclear,,"1,148",,"not a twin star: its pulses would arrive minutes early and late, and they keep time to seconds",Gaia DR4: the orbit. I found nobody calling it a planet,,about 11 (9 to 12)
+TIC 238043609,,unclear,,596,,red dwarf with a very strong wobble,Gaia DR4: the orbit. I found nobody calling it a planet,,11.2
+TIC 375872590,,unclear,,"1,455",,red dwarf; wide companion star; weight depends on the shape of the orbit,Gaia DR4: the orbit. I found nobody calling it a planet,,about 6 to 8
+TIC 78791361,,unclear,,652,,red dwarf; wide companion star,Gaia DR4: the orbit. I found nobody calling it a planet,,7.4
+TIC 372082640,,unclear,,622,,wide companion star; spotty star that spins in about 3.6 days,Gaia DR4: the orbit. I found nobody calling it a planet,,5.8
+TIC 366039347,,unclear,,"1,325",,wide companion star; line test cannot tell,Gaia DR4: the orbit. I found nobody calling it a planet,,4.6
+TIC 332775438,,unclear,,"1,518",,"steady speed, but no line width to test",Gaia DR4: the orbit. I found nobody calling it a planet,,3.2
+TIC 20491723,,unclear,,"1,372",,the weakest entry in Gaia's own scores,Gaia DR4: the orbit. I found nobody calling it a planet,,5.1
+TIC 350444413,,unclear,,"1,910",,"orbit about as long as Gaia's data, so poorly known","Gaia DR4: the orbit. I found nobody calling it a planet; Planet Hunters volunteer pcris (May 2019): one possible dip, not checked here",,9.8
+TIC 257527144,,unclear,,"1,172",,faint red dwarf; my orbit and Gaia's agree only roughly,Gaia DR4: the orbit. I found nobody calling it a planet,,6.4
+TIC 51637701,,unclear,,"1,230",,faint red dwarf,Gaia DR4: the orbit. I found nobody calling it a planet,,11.2
+TIC 258975320,,unclear,,"1,326",,faint red dwarf,Gaia DR4: the orbit. I found nobody calling it a planet,,9.3
+TIC 282557080,,unclear,,"about 1,700",,"very close star, but the orbit is poorly known",Gaia DR4: the orbit. I found nobody calling it a planet,,about 1
+TIC 38005437,,other,,2.1161,,"probably a brown dwarf, about 56 Jupiters (48-65) from Gaia's speeds, 36 (28-47) from the stretching of the star","UAN working group on ExoFOP, 2024 (one dip); Gaia DR4: the speeds orbit and a lower limit of about 47 Jupiters; NASA's pipeline: the 2.116 day dips; El-Badry et al. 2021: a faint companion star",,
+TIC 422451821,,other,,"1,756",,"probably a brown dwarf, about 16 to 19 Jupiters from the star's wobble; its pulses rule out two equal stars",Gaia DR4: the orbit,,
+TIC 57694405,TOI-6526.01,other,,14.7,,"dips growing, from 2-3 h (2021) to 3.6-4 h (2026)",TESS team; Planet Hunters volunteers marked dips in 2026; Phil Evans (ExoFOP): a May 2025 night that fits the longer length,,
+TIC 352764091,TOI-1287.01,other,,9.60 to 9.63,,"spacing between dips has stretched since 2019, cause not known",TESS team; flagged for uneven dips by Bayesian Exoplanets (Nov 2026) and K. Pearson (Dec 2026); E. Roske (26 Dec 2026): an unseen body as the cause; Lester et al. 2022: 84% likely to circle the main star; RAVEN (2026): a high-probability planet; Planet Hunters volunteers discussed it from 2019,0.1% to 1.3%,
+,LP 816-60,other,,11.85,,"a wobble in the star's speed, steady from 2013 to 2020; at least 2.4 Earth masses if a planet; weaker with one telescope alone","I found no earlier report of this period; a SPIRou team has watched the star since April 2025, data not public yet",,
+TIC 411340162,,not a planet,,,,red dwarf pair 0.38 arcsec from the star,TSTPC 2025,,
+TIC 9844069,,not a planet,17-20,22 possible,,most likely a small star; too wide for a planet,Hawthorn 2024 (two dips),,
+TIC 469791892,TOI-4345.01,not a planet,,12.89,,dips of 2019-20 are gone in 2023-26; a steady planet is ruled out,TESS team,,

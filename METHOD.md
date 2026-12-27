@@ -1,15 +1,26 @@
 # How the stars were checked
 
-These are the questions asked of each star. The ones under "Other systems" came from separate searches and were checked later. TIC 356199125 also came from a separate search and had different checks.
+These are the questions asked of each star. The ones under "Other systems" came from separate searches and were checked later. The stars found by their wobble are [explained below](#stars-found-by-their-wobble).
 
 1. **Has someone already reported it?** ExoFOP, the NASA archive, arXiv, and lists of single dips were searched. A search can miss things.
 2. **Is the dip real?** It was measured again in several versions of the TESS data, and often straight from the pixels.
-3. **Is it on this star?** The lost light was located in the picture and compared with every known neighbour. One "planet" here turned out to be a pair of stars next door, and another a faint pair bound to the star.
+3. **Is it on this star?** The lost light was located in the picture and compared with every known neighbour. One "planet" here turned out to be a faint pair of stars bound to the main star.
 4. **Which orbits still fit?** Every orbit that would need a dip at a time when TESS saw nothing was crossed out.
 5. **How heavy is it?** Gaia's new data (DR4) and public telescope speeds were checked for a swing of the star. This exposed three pairs of stars, which are not listed here.
 6. **What else could it be?** Each page gives the main doubts.
 
-The key results for six stars were then measured a second time with separate code. Those were still the same TESS data, so it is not an independent telescope.
+The key results for some of the stars were then measured a second time with separate code. Those were still the same TESS data, so it is not an independent telescope.
+
+## Stars found by their wobble
+
+Gaia's new data (DR4) list orbits for many stars. I took the ones that would mean a companion under 13 Jupiters but are not on Gaia's own planet list, and asked two questions. HD 88976, HIP 72505 and TIC 422451821 came from a search of hot stars instead.
+
+1. **Is the wobble real?** I fitted Gaia's separate visits again with my own code and compared the result with shuffled data. Of 33 known planets put through the same test, 28 passed. Of 95 leftover stars, 70 passed.
+2. **Is it a planet, or two stars?** This is the main trap. Two nearly equal stars going round each other barely move their combined light, which looks just like a planet. But a pair is brighter than one star of the same colour. Most of the 70 failed on that. It isn't perfect: 14 of 200 likely pairs would still have got through.
+
+For a few stars there was a third test: two stars should show wide or split lines in Gaia's spectra, or shift the timing of the star's pulses.
+
+These all rest on Gaia's data. Speeds from a telescope on the ground would confirm or sink them.
 
 ## False-alarm scores
 
@@ -25,7 +36,7 @@ To see whether the scores mean anything here, 49 known planets and 25 known fake
 
 The lists show every score. A star's own page shows it only if it is under 1.5%.
 
-So a low score is support, not proof, and a score over 50% is a strong warning. The tool can't tell a planet from a brown dwarf of the same size. A range means the score depends on which orbit is right. For TIC 44024153 the two numbers are with and without a sharp image. The scores marked unsteady come from an earlier run whose repeats disagreed a lot.
+So a low score is support, not proof, and a score over 50% is a strong warning. The tool can't tell a planet from a brown dwarf of the same size. A range means the score depends on which orbit is right. For TIC 44024153 the two numbers are with and without a sharp image.
 
 ## Where things come from
 

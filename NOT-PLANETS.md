@@ -10,7 +10,6 @@ Each of these looked like a planet at first. The pages say what gave it away.
 |---|---|---|---|---|---|---|
 | [TIC 411340162](stars/TIC-411340162.md) |  |  |  | red dwarf pair 0.38 arcsec from the star | TSTPC 2025 |  |
 | [TIC 9844069](stars/TIC-9844069.md) | 17-20 | 22 possible |  | most likely a small star; too wide for a planet | Hawthorn 2024 (two dips) |  |
-| [TOI-4345.01](stars/TIC-469791892.md) |  | 12.89 |  | dips of 2019-20 are gone in 2023-26; a steady planet is ruled out | TESS team |  |
 
 ## Found by their wobble
 

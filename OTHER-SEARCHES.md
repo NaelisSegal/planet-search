@@ -8,35 +8,35 @@ I found no earlier public proposal that a planet explains these particular signa
 
 | Star | Current assessment | What I found |
 |---|---|---|
-| [TIC 233297754](stars/TIC-233297754.md) | **Strong** | five dips on one clock; a companion star 1.7 arcsec away could be the one that dims |
-| [TIC 313452324](stars/TIC-313452324.md) | **Strong** | bright star; twin unlikely from its brightness |
-| [TIC 349312336](stars/TIC-349312336.md) | **Strong** | wobble found twice with separate code; not in Gaia's orbit lists |
-| [TIC 144522711](stars/TIC-144522711.md) | **Strong** | not two equal stars; a longer orbit and a brown dwarf are still possible |
+| [TIC 233297754](stars/TIC-233297754.md) | Strong | five dips on one clock; a companion star 1.7 arcsec away could be the one that dims |
+| [TIC 313452324](stars/TIC-313452324.md) | Strong | bright star; twin unlikely from its brightness |
+| [TIC 349312336](stars/TIC-349312336.md) | Strong | wobble found twice with separate code; not in Gaia's orbit lists |
+| [TIC 144522711](stars/TIC-144522711.md) | Strong | not two equal stars; a longer orbit and a brown dwarf are still possible |
 
 ## Weak
 
 | Star | Current assessment | What I found |
 |---|---|---|
-| [TIC 271537520](stars/TIC-271537520.md) | **Weak** | tiny dips in four years of Kepler data, only just stronger than chance |
-| [TIC 73118372](stars/TIC-73118372.md) | **Weak** | not a twin star: its pulses would arrive minutes early and late, and they keep time to seconds |
-| [TIC 238043609](stars/TIC-238043609.md) | **Weak** | very clear wobble, but too bright for one star; two stars is the better guess |
-| [TIC 375872590](stars/TIC-375872590.md) | **Weak** | rather bright for one star; two stars is the better guess |
-| [TIC 20491723](stars/TIC-20491723.md) | **Weak** | real wobble, but the orbit depends on which data are used |
-| [TIC 350444413](stars/TIC-350444413.md) | **Weak** | full orbit not seen yet; Gaia's own planet score is 0% |
-| [TIC 258975320](stars/TIC-258975320.md) | **Weak** | faint red dwarf; too bright for one star, so may be two |
-| [LP 816-60](stars/LP-816-60.md) | **Weak** | an 11.85-day wobble in the star’s speed, distinct from the [wider companion proposed earlier](stars/LP-816-60.md#an-earlier-candidate-farther-out) |
+| [TIC 271537520](stars/TIC-271537520.md) | Weak | tiny dips in four years of Kepler data, only just stronger than chance |
+| [TIC 73118372](stars/TIC-73118372.md) | Weak | not a twin star: its pulses would arrive minutes early and late, and they keep time to seconds |
+| [TIC 238043609](stars/TIC-238043609.md) | Weak | very clear wobble, but too bright for one star; two stars is the better guess |
+| [TIC 375872590](stars/TIC-375872590.md) | Weak | rather bright for one star; two stars is the better guess |
+| [TIC 20491723](stars/TIC-20491723.md) | Weak | real wobble, but the orbit depends on which data are used |
+| [TIC 350444413](stars/TIC-350444413.md) | Weak | full orbit not seen yet; Gaia's own planet score is 0% |
+| [TIC 258975320](stars/TIC-258975320.md) | Weak | faint red dwarf; too bright for one star, so may be two |
+| [LP 816-60](stars/LP-816-60.md) | Weak | an 11.85-day wobble in the star’s speed, distinct from the [wider companion proposed earlier](stars/LP-816-60.md#an-earlier-candidate-farther-out) |
 
 ## Brown dwarf candidates
 
 | Star | Current assessment | What I found |
 |---|---|---|
-| [TIC 422451821](stars/TIC-422451821.md) | **Brown dwarf candidate** | probably a brown dwarf, about 16 to 19 Jupiters from the star's wobble; its pulses rule out two equal stars |
+| [TIC 422451821](stars/TIC-422451821.md) | Brown dwarf candidate | probably a brown dwarf, about 16 to 19 Jupiters from the star's wobble; its pulses rule out two equal stars |
 
 ## Probably not planets
 
 | Star | Current assessment | What I found |
 |---|---|---|
-| [TIC 372082640](stars/TIC-372082640.md) | **Not a planet** | two stars, going round each other every 3.29 days; the 622 day wobble was a false echo of that |
-| [TIC 78791361](stars/TIC-78791361.md) | **Probably not a planet** | probably two stars, not proven: it is too bright for one |
+| [TIC 372082640](stars/TIC-372082640.md) | Not a planet | two stars, going round each other every 3.29 days; the 622 day wobble was a false echo of that |
+| [TIC 78791361](stars/TIC-78791361.md) | Probably not a planet | probably two stars, not proven: it is too bright for one |
 
 [Previously reported candidates](PREVIOUSLY-REPORTED.md) · [Back to the front page](README.md)

@@ -2,12 +2,12 @@
 
 These are the questions asked of each star. See [how the ratings work](ASSESSMENTS.md). The stars found by their wobble are [explained below](#stars-found-by-their-wobble).
 
-1. **Has someone already reported it?** ExoFOP, the NASA archive, arXiv, and lists of single dips were searched. A search can miss things.
-2. **Is the dip real?** It was measured again in several versions of the TESS data, and often straight from the pixels.
-3. **Is it on this star?** The lost light was located in the picture and compared with every known neighbour. One "planet" here turned out to be a faint pair of stars bound to the main star.
-4. **Which orbits still fit?** Every orbit that would need a dip at a time when TESS saw nothing was crossed out.
-5. **How heavy is it?** Gaia's new data (DR4) and public telescope speeds were checked for a swing of the star. This exposed three pairs of stars, which are not listed here.
-6. **What else could it be?** Each page gives the main doubts.
+1. Has someone already reported it? ExoFOP, the NASA archive, arXiv, and lists of single dips were searched. A search can miss things.
+2. Is the dip real? It was measured again in several versions of the TESS data, and often straight from the pixels.
+3. Is it on this star? The lost light was located in the picture and compared with every known neighbour. One "planet" here turned out to be a faint pair of stars bound to the main star.
+4. Which orbits still fit? Every orbit that would need a dip at a time when TESS saw nothing was crossed out.
+5. How heavy is it? Gaia's new data (DR4) and public telescope speeds were checked for a swing of the star. This exposed three pairs of stars, which are not listed here.
+6. What else could it be? Each page gives the main doubts.
 
 The key results for some of the stars were then measured a second time with separate code. Those were still the same TESS data, so it is not an independent telescope.
 
@@ -15,8 +15,8 @@ The key results for some of the stars were then measured a second time with sepa
 
 Gaia's new data (DR4) list orbits for many stars. I took the ones that would mean a companion under 13 Jupiters but are not on Gaia's own planet list, and asked two questions. HD 88976, HIP 72505 and TIC 422451821 came from a search of hot stars instead.
 
-1. **Is the wobble real?** I fitted Gaia's separate visits again with my own code and compared the result with shuffled data. Of 33 known planets put through the same test, 28 passed. Of 95 leftover stars, 70 passed.
-2. **Is it a planet, or two stars?** This is the main trap. Two nearly equal stars going round each other barely move their combined light, which looks just like a planet. But a pair is brighter than one star of the same colour. Most of the 70 failed on that. It isn't perfect: 14 of 200 likely pairs would still have got through.
+1. Is the wobble real? I fitted Gaia's separate visits again with my own code and compared the result with shuffled data. Of 33 known planets put through the same test, 28 passed. Of 95 leftover stars, 70 passed.
+2. Is it a planet, or two stars? This is the main trap. Two nearly equal stars going round each other barely move their combined light, which looks just like a planet. But a pair is brighter than one star of the same colour. Most of the 70 failed on that. It isn't perfect: 14 of 200 likely pairs would still have got through.
 
 My quick test had a gap: it only tried orbits longer than 20 days, and a faster pair of stars can look like a slow orbit. TIC 372082640 got through that way and was caught later. I then tested the other stars from Gaia's leftover orbits that are still listed here for fast orbits, down to half a day, and the slow orbit fits each of them better.
 
@@ -52,15 +52,15 @@ So a low score is support, not proof, and a score over 50% is a strong warning. 
 
 ## Words on the star pages
 
-- **Misfit**: how badly a model misses the data. Lower is better. Astronomers call it chi-squared.
-- **Stretched**: how far an orbit is from a circle. 0 is a circle. Astronomers call it eccentricity, or e.
-- **QLP, TESS-SPOC, TGLC**: different teams' versions of the same TESS data.
-- **ppm**: parts per million. 10,000 ppm is 1%.
-- **TJD**: the TESS date count, days since 8 December 2014 at noon UT (BJD - 2457000).
-- **S45**: TESS sector 45, about four weeks of watching one patch of sky.
-- **au**: the distance from Earth to the Sun.
-- **RUWE**: Gaia's measure of how well a star behaves as a single point. Around 1 is normal.
-- **Brown dwarf**: something between a planet and a star, about 13 to 80 Jupiters heavy.
+- Misfit: how badly a model misses the data. Lower is better. Astronomers call it chi-squared.
+- Stretched: how far an orbit is from a circle. 0 is a circle. Astronomers call it eccentricity, or e.
+- QLP, TESS-SPOC, TGLC: different teams' versions of the same TESS data.
+- ppm: parts per million. 10,000 ppm is 1%.
+- TJD: the TESS date count, days since 8 December 2014 at noon UT (BJD - 2457000).
+- S45: TESS sector 45, about four weeks of watching one patch of sky.
+- au: the distance from Earth to the Sun.
+- RUWE: Gaia's measure of how well a star behaves as a single point. Around 1 is normal.
+- Brown dwarf: something between a planet and a star, about 13 to 80 Jupiters heavy.
 
 ## Acknowledgements
 

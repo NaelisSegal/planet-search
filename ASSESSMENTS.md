@@ -1,10 +1,10 @@
 # How likely is a planet?
 
-These ratings describe the evidence for a planet. Even **Very likely** falls short of confirmation. A system appears once under its main signal. For three systems I also rate a possible second planet.
+These ratings describe the evidence for a planet. Even Very likely falls short of confirmation. A system appears once under its main signal. For three systems I also rate a possible second planet.
 
-- **Very likely** means repeated transits and radial velocities agree on an orbit and give a planetary mass.
-- **Strong** means several checks support a planet, but the mass, orbit or source of the signal may still be uncertain.
-- **Weak** means a planet is possible, but the observations are sparse or another explanation fits about as well or better. The dip or wobble itself can be real.
+- Very likely means repeated transits and radial velocities agree on an orbit and give a planetary mass.
+- Strong means several checks support a planet, but the mass, orbit or source of the signal may still be uncertain.
+- Weak means a planet is possible, but the observations are sparse or another explanation fits about as well or better. The dip or wobble itself can be real.
 
 Size is in Earth diameters. A count such as “22 possible” gives the number of periods that still fit. The [false-alarm score](METHOD.md#false-alarm-scores) comes from TRICERATOPS. A blank means no score. [Wobble masses](METHOD.md#stars-found-by-their-wobble) assume a dark companion.
 
@@ -21,15 +21,15 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 
 | Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | Score |
 |---|---|---|---|---|---|---|
-| [TIC 140215502](stars/TIC-140215502.md) | 6.2 | 148.66 (or 297, 99, 74) | 18 Jan 21:03 if 148.66 or 74 | **Strong** (three matching dips)<br>**Weak** (Sector 5 dip). Three dips fit one orbit. The single Sector 5 dip may come from a second planet. | S32 dip on ExoFOP 2021; Hawthorn 2024 (S5 and S32 dips as a pair); two teams follow it at 146.78 d; coracle-us (Oct 2026): the S87 and S107 dips and these orbits, as one option | 5-8% |
+| [TIC 140215502](stars/TIC-140215502.md) | 6.2 | 148.66 (or 297, 99, 74) | 18 Jan 21:03 if 148.66 or 74 | Strong (three matching dips)<br>Weak (Sector 5 dip). Three dips fit one orbit. The single Sector 5 dip may come from a second planet. | S32 dip on ExoFOP 2021; Hawthorn 2024 (S5 and S32 dips as a pair); two teams follow it at 146.78 d; coracle-us (Oct 2026): the S87 and S107 dips and these orbits, as one option | 5-8% |
 | [TIC 455238504](stars/TIC-455238504.md) | 11.8 | 47 possible | TESS is watching until mid January | public speeds rule out a star | R. Brahm (WINE), ExoFOP, Dec 2020 (single transit, planet candidate) |  |
 | [TIC 44024153](stars/TIC-44024153.md) | 9.3 | 28.84, likely | 25 Jan | orbit rests on two Gaia visits | TSTPC 2025 (first dip); D. Jütte (Dec 2026): second dip; A. Anand (25 Dec 2026) listed two dips and 36 possible periods | 4% (18% without sharp image) |
-| [TIC 97975310](stars/TIC-97975310.md) | 10.6 and 10+ | 94-188 and about 56 |  | **Strong** (dip A)<br>**Strong** (dip B). Two different dips and a two-planet velocity fit. Each object was seen crossing only once. | Salinas 2025 (first dip); two HARPS teams |  |
+| [TIC 97975310](stars/TIC-97975310.md) | 10.6 and 10+ | 94-188 and about 56 |  | Strong (dip A)<br>Strong (dip B). Two different dips and a two-planet velocity fit. Each object was seen crossing only once. | Salinas 2025 (first dip); two HARPS teams |  |
 | [KIC 11229395 (TIC 48304182)](stars/TIC-48304182.md) | 10.6 | 32.58 | 19 Jan | ten dips; weight unknown | Salinas 2025 (first dip); A. Anand (25 Dec 2026) listed a period of about 32.576 days | 4% (11% with a neighbour kept in) |
 | [TIC 119362383](stars/TIC-119362383.md) | 11.7 | 62.86 | 1 Mar | not a star (under 84 Jupiters) | TSTPC 2024 (one dip) | 3% |
 | [TIC 233096001](stars/TIC-233096001.md) | 7.3 | 315, 394, 788 or 1576 | 25 Jun 08:45 if 394, 12 Sep 03:58 if 315 | dips too short for a round orbit | Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list |  |
 | [TIC 24115048](stars/TIC-24115048.md) | 10 | seven, 67.7 to 541.6 | 14 Jan, 15 Apr 03:17 if 90.3, 14 Jul 09:44 if 180.5 or 90.3 | quiet star, no neighbour that matters | TSTPC 2025 (one dip); A. Anand (25 Dec 2026): second dip, in an automatic list |  |
-| [TIC 162031311](stars/TIC-162031311.md) | 11.5 and 8.3 | open |  | **Strong** (four shallower dips)<br>**Weak** (two deeper dips). Four shallow dips and two deeper ones. Two interacting planets could explain the timing. | UBC planet search, 2025; coracle-us (Oct 2026): two of the six dips; A. Anand (25 Dec 2026) listed repeat events with several possible periods |  |
+| [TIC 162031311](stars/TIC-162031311.md) | 11.5 and 8.3 | open |  | Strong (four shallower dips)<br>Weak (two deeper dips). Four shallow dips and two deeper ones. Two interacting planets could explain the timing. | UBC planet search, 2025; coracle-us (Oct 2026): two of the six dips; A. Anand (25 Dec 2026) listed repeat events with several possible periods |  |
 | [TIC 100991578](stars/TIC-100991578.md) | 9.3 | 29 possible |  | weight unknown | Salinas 2025 (first dip); being followed; Planet Hunters volunteer paulearth (26 Dec 2026): the second dip |  |
 | [HIP 98645](stars/TIC-233297754.md) | 2.7 or 4 | 70.94 | 13 Jan | five dips on one clock; a companion star 1.7 arcsec away could be the one that dims | I found no earlier report of the dips |  |
 | [TOI-6526.01](stars/TIC-57694405.md) |  | 14.7 |  | dips growing, from 2-3 h (2021) to 3.6-4 h (2026) | TESS team; Planet Hunters volunteers marked dips in 2026; Phil Evans (ExoFOP): a May 2025 night that fits the longer length |  |
@@ -54,7 +54,7 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 
 | Star | Weight (Jupiters) | Orbit (days) | What we know | Reported before by |
 |---|---|---|---|---|
-| [HD 88976](stars/TIC-73118372.md) | about 11 (9 to 12) | 1,148 | **not a twin star:** its pulses would arrive minutes early and late, and they keep time to seconds | Gaia DR4: the orbit. I found nobody calling it a planet |
+| [HD 88976](stars/TIC-73118372.md) | about 11 (9 to 12) | 1,148 | not a twin star: its pulses would arrive minutes early and late, and they keep time to seconds | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 238043609](stars/TIC-238043609.md) | about 12 | 596 | very clear wobble, but too bright for one star; two stars is the better guess | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 375872590](stars/TIC-375872590.md) | about 7 (6 to 11) | 1,455 | rather bright for one star; two stars is the better guess | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 20491723](stars/TIC-20491723.md) | about 5 (4 to 9) | 1,372 | real wobble, but the orbit depends on which data are used | Gaia DR4: the orbit. I found nobody calling it a planet |
@@ -65,8 +65,8 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 
 | Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | Score |
 |---|---|---|---|---|---|---|
-| [TIC 38005437](stars/TIC-38005437.md) |  | 2.12 |  | **probably a brown dwarf**, about 56 Jupiters (48-65) from Gaia's speeds, 36 (28-47) from the stretching of the star | UAN working group on ExoFOP, 2024 (one dip); Gaia DR4: the speeds orbit and a lower limit of about 47 Jupiters; NASA's pipeline: the 2.116 day dips; El-Badry et al. 2021: a faint companion star |  |
-| [TIC 422451821](stars/TIC-422451821.md) |  | 1,756 |  | **probably a brown dwarf**, about 16 to 19 Jupiters from the star's wobble; its pulses rule out two equal stars | Gaia DR4: the orbit |  |
+| [TIC 38005437](stars/TIC-38005437.md) |  | 2.12 |  | probably a brown dwarf, about 56 Jupiters (48-65) from Gaia's speeds, 36 (28-47) from the stretching of the star | UAN working group on ExoFOP, 2024 (one dip); Gaia DR4: the speeds orbit and a lower limit of about 47 Jupiters; NASA's pipeline: the 2.116 day dips; El-Badry et al. 2021: a faint companion star |  |
+| [TIC 422451821](stars/TIC-422451821.md) |  | 1,756 |  | probably a brown dwarf, about 16 to 19 Jupiters from the star's wobble; its pulses rule out two equal stars | Gaia DR4: the orbit |  |
 
 ## Probably not planets
 
@@ -77,7 +77,7 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 
 | Star | Weight (Jupiters) | Orbit (days) | What we know | Reported before by |
 |---|---|---|---|---|
-| [TIC 372082640](stars/TIC-372082640.md) |  |  | **two stars**, going round each other every 3.29 days; the 622 day wobble was a false echo of that | Gaia DR4: both orbits |
-| [TIC 78791361](stars/TIC-78791361.md) |  | 671 | **probably two stars**, not proven: it is too bright for one | Gaia DR4: the orbit |
+| [TIC 372082640](stars/TIC-372082640.md) |  |  | two stars, going round each other every 3.29 days; the 622 day wobble was a false echo of that | Gaia DR4: both orbits |
+| [TIC 78791361](stars/TIC-78791361.md) |  | 671 | probably two stars, not proven: it is too bright for one | Gaia DR4: the orbit |
 
 [Back to the front page](README.md)

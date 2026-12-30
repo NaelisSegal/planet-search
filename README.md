@@ -1,8 +1,8 @@
 # Planet search
 
-With help from Claude, I searched public observations of **36 star systems** for signs of planets. I looked for dips in starlight and changes in how stars move.
+With help from Claude, I searched public telescope data for planets around other stars. I looked for the dips in brightness and small wobbles in a star’s motion that orbiting planets can cause.
 
-For [**4 strong and 8 weak candidates**](OTHER-SEARCHES.md), I found no earlier public report proposing a planet to explain the signal. Some of the orbits were already known. All 12 candidates need follow-up.
+This repository documents 36 systems from that search. For [4 strong and 8 weak candidates](OTHER-SEARCHES.md), I found no earlier public report proposing a planet to explain the signal. Some of the orbits were already known. All 12 candidates need follow-up.
 
 ## How strong is the evidence?
 
@@ -31,9 +31,9 @@ Three of the 21 previously reported systems show hints of a second planet. The r
 
 | Star | Evidence for a second planet | What I found |
 |---|---|---|
-| [TIC 97975310](stars/TIC-97975310.md) | **Strong** | The two dips have different shapes. Two planets fit the star’s measured velocities better than one, but each dip appeared only once. |
-| [TIC 140215502](stars/TIC-140215502.md) | **Weak** | Three dips follow a regular pattern. The earliest dip falls 9.4 days off that pattern. I found no repeat of it. |
-| [TIC 162031311](stars/TIC-162031311.md) | **Weak** | Four dips are shallow and two are deeper. The timing leaves 29 possible periods for the deeper pair. |
+| [TIC 97975310](stars/TIC-97975310.md) | Strong | The two dips have different shapes. Two planets fit the star’s measured velocities better than one, but each dip appeared only once. |
+| [TIC 140215502](stars/TIC-140215502.md) | Weak | Three dips follow a regular pattern. The earliest dip falls 9.4 days off that pattern. I found no repeat of it. |
+| [TIC 162031311](stars/TIC-162031311.md) | Weak | Four dips are shallow and two are deeper. The timing leaves 29 possible periods for the deeper pair. |
 
 ## Found a mistake?
 

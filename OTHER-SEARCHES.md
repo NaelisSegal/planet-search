@@ -15,16 +15,27 @@ I found no earlier public proposal that a planet explains these particular signa
 
 ## Weak
 
+### Promising but uncertain
+
+I think a planet is a plausible explanation for each of these four signals, but I'm still unsure what causes them.
+
 | Star | Current assessment | What I found |
 |---|---|---|
-| [TIC 271537520](stars/TIC-271537520.md) | Weak | tiny dips in four years of Kepler data, only just stronger than chance |
-| [TIC 349312336](stars/TIC-349312336.md) | Weak | a 44-day orbit fits nearly as well as the three-year orbit and would imply a much heavier companion |
-| [TIC 238043609](stars/TIC-238043609.md) | Weak | very clear wobble, but too bright for one star; two stars is the better guess |
-| [TIC 375872590](stars/TIC-375872590.md) | Weak | rather bright for one star; two stars is the better guess |
-| [TIC 20491723](stars/TIC-20491723.md) | Weak | real wobble, but the orbit depends on which data are used |
-| [TIC 350444413](stars/TIC-350444413.md) | Weak | full orbit not seen yet; Gaia's own planet score is 0% |
-| [TIC 258975320](stars/TIC-258975320.md) | Weak | faint red dwarf; too bright for one star, so may be two |
-| [LP 816-60](stars/LP-816-60.md) | Weak | an 11.85-day wobble in the star’s speed, distinct from the [wider companion proposed earlier](stars/LP-816-60.md#an-earlier-candidate-farther-out) |
+| [LP 816-60](stars/LP-816-60.md) | Weak | The 11.85-day wobble in the star's speed is distinct from the [wider companion proposed earlier](stars/LP-816-60.md#an-earlier-candidate-farther-out). Activity on the star could still explain it. |
+| [TIC 20491723](stars/TIC-20491723.md) | Weak | The wobble looks real, but the orbit depends on which observations are used. |
+| [KIC 6960377 (TIC 271537520)](stars/TIC-271537520.md) | Weak | The tiny dips in four years of Kepler data barely stand out from the noise. |
+| [HIP 72505 (TIC 349312336)](stars/TIC-349312336.md) | Weak | A 44-day orbit fits nearly as well as the three-year orbit and would imply a much heavier companion. |
+
+### Less likely to be planets
+
+I think other explanations are more likely for these four systems, though a planet is still possible in each one.
+
+| Star | Current assessment | What I found |
+|---|---|---|
+| [TIC 350444413](stars/TIC-350444413.md) | Weak | Gaia has yet to observe a full orbit. Its mass estimates favour a heavier companion. |
+| [TIC 375872590](stars/TIC-375872590.md) | Weak | The star looks unusually bright compared with its wide companion. It may itself be a pair. |
+| [TIC 238043609](stars/TIC-238043609.md) | Weak | Two similar stars could explain both the clear wobble and the extra light. |
+| [TIC 258975320](stars/TIC-258975320.md) | Weak | This red dwarf looks unusually bright in both visible and infrared light. It may be two stars. |
 
 ## Brown dwarf candidates
 

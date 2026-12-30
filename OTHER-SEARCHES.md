@@ -18,7 +18,7 @@ I found no earlier public proposal that a planet explains these particular signa
 | Star | Current assessment | What I found |
 |---|---|---|
 | [TIC 271537520](stars/TIC-271537520.md) | **Weak** | tiny dips in four years of Kepler data, only just stronger than chance |
-| [TIC 73118372](stars/TIC-73118372.md) | **Weak** | not a twin star: its pulses would arrive minutes early and late, and they keep time to seconds |
+| [TIC 73118372](stars/TIC-73118372.md) | **Weak** | its pulses rule out a twin star. [Mitra and Cao](https://doi.org/10.5281/zenodo.25738466) later proposed a planet on a similar orbit |
 | [TIC 238043609](stars/TIC-238043609.md) | **Weak** | very clear wobble, but too bright for one star; two stars is the better guess |
 | [TIC 375872590](stars/TIC-375872590.md) | **Weak** | rather bright for one star; two stars is the better guess |
 | [TIC 20491723](stars/TIC-20491723.md) | **Weak** | real wobble, but the orbit depends on which data are used |

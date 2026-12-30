@@ -54,7 +54,7 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 
 | Star | Weight (Jupiters) | Orbit (days) | What we know | Reported before by |
 |---|---|---|---|---|
-| [HD 88976](stars/TIC-73118372.md) | about 11 (9 to 12) | 1,148 | **not a twin star:** its pulses would arrive minutes early and late, and they keep time to seconds | Gaia DR4: the orbit. I found nobody calling it a planet |
+| [HD 88976](stars/TIC-73118372.md) | about 11 (9 to 12) | 1,148 | **not a twin star:** its pulses would arrive minutes early and late, and they keep time to seconds | Gaia DR4 listed the orbit. [Mitra and Cao](https://doi.org/10.5281/zenodo.25738466) proposed a planet in a report dated 28 Dec 2026, after this page first appeared. |
 | [TIC 238043609](stars/TIC-238043609.md) | about 12 | 596 | very clear wobble, but too bright for one star; two stars is the better guess | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 375872590](stars/TIC-375872590.md) | about 7 (6 to 11) | 1,455 | rather bright for one star; two stars is the better guess | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 20491723](stars/TIC-20491723.md) | about 5 (4 to 9) | 1,372 | real wobble, but the orbit depends on which data are used | Gaia DR4: the orbit. I found nobody calling it a planet |

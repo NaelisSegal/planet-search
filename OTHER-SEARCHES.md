@@ -10,7 +10,7 @@ I found no earlier public proposal that a planet explains these particular signa
 |---|---|---|
 | [TIC 233297754](stars/TIC-233297754.md) | Strong | five dips on one clock; a companion star 1.7 arcsec away could be the one that dims |
 | [TIC 313452324](stars/TIC-313452324.md) | Strong | bright star; twin unlikely from its brightness |
-| [TIC 349312336](stars/TIC-349312336.md) | Strong | wobble found twice with separate code; not in Gaia's orbit lists |
+| [TIC 73118372](stars/TIC-73118372.md) | Strong | pulse timing makes a pair of equal stars unlikely but still allows a low-mass brown dwarf |
 | [TIC 144522711](stars/TIC-144522711.md) | Strong | not two equal stars; a longer orbit and a brown dwarf are still possible |
 
 ## Weak
@@ -18,7 +18,7 @@ I found no earlier public proposal that a planet explains these particular signa
 | Star | Current assessment | What I found |
 |---|---|---|
 | [TIC 271537520](stars/TIC-271537520.md) | Weak | tiny dips in four years of Kepler data, only just stronger than chance |
-| [TIC 73118372](stars/TIC-73118372.md) | Weak | not a twin star: its pulses would arrive minutes early and late, and they keep time to seconds |
+| [TIC 349312336](stars/TIC-349312336.md) | Weak | a 44-day orbit fits nearly as well as the three-year orbit and would imply a much heavier companion |
 | [TIC 238043609](stars/TIC-238043609.md) | Weak | very clear wobble, but too bright for one star; two stars is the better guess |
 | [TIC 375872590](stars/TIC-375872590.md) | Weak | rather bright for one star; two stars is the better guess |
 | [TIC 20491723](stars/TIC-20491723.md) | Weak | real wobble, but the orbit depends on which data are used |

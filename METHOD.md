@@ -18,11 +18,15 @@ Gaia's new data (DR4) list orbits for many stars. I took the ones that would mea
 1. Is the wobble real? I fitted Gaia's separate visits again with my own code and compared the result with shuffled data. Of 33 known planets put through the same test, 28 passed. Of 95 leftover stars, 70 passed.
 2. Is it a planet, or two stars? This is the main trap. Two nearly equal stars going round each other barely move their combined light, which looks just like a planet. But a pair is brighter than one star of the same colour. Most of the 70 failed on that. It isn't perfect: 14 of 200 likely pairs would still have got through.
 
-My quick test had a gap: it only tried orbits longer than 20 days, and a faster pair of stars can look like a slow orbit. TIC 372082640 got through that way and was caught later. I then tested the other stars from Gaia's leftover orbits that are still listed here for fast orbits, down to half a day, and the slow orbit fits each of them better.
+Gaia’s visits can make a short orbit look much longer. This happened with [TIC 372082640](stars/TIC-372082640.md). Short orbits also fit the positions nearly as well for [HIP 72505](stars/TIC-349312336.md#another-possible-orbit) and, with a slow drift, for [TIC 350444413](stars/TIC-350444413.md) and [TIC 258975320](stars/TIC-258975320.md).
 
 For a few stars there was a third test: two stars should show wide or split lines in Gaia's spectra, or shift the timing of the star's pulses.
 
 These all rest on Gaia's data. Speeds from a telescope on the ground would confirm or sink them.
+
+## Gaia planet scores
+
+The [Gaia DR4 catalogue](https://arxiv.org/pdf/2612.15775#page=3) gives some stars a planet candidate score. It uses the star’s brightness and colour and the mass estimate to assess whether the star is on the main sequence with a dark companion below 20 Jupiter masses. The score uses a higher mass limit than the 13 Jupiters used here and leaves out follow-up observations such as pulse timings.
 
 ## False-alarm scores
 

@@ -38,7 +38,7 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 |---|---|---|---|---|
 | [TIC 84886519](stars/TIC-84886519.md) | 3.3 | 917 | very solid wobble, but the star is bright for one, so it may be two | [dr4cast, rank 486](https://github.com/Script-hpp/dr4cast/blob/v1.0/release/v1/list2_planets.csv#L494) (25 Sep 2026) predicted a possible planet without a period. Gaia DR4 listed the orbit. |
 | [HIP 64527](stars/TIC-313452324.md) | 7 to 12 | 1,218 | bright star; twin unlikely from its brightness | Gaia DR4: the orbit. I found nobody calling it a planet |
-| [HIP 72505](stars/TIC-349312336.md) | 6 to 18 | 870 to 1,240 | wobble found twice with separate code; not in Gaia's orbit lists | I found no earlier report |
+| [HD 88976](stars/TIC-73118372.md) | about 11 (9 to 12) | 1,148 | pulse timing makes a pair of equal stars unlikely but still allows a low-mass brown dwarf | Gaia DR4 listed the orbit. I found no earlier planet proposal for this signal. |
 | [HIP 15834](stars/TIC-144522711.md) | about 8 to 9 (7 to 13) | 1,089 | not two equal stars; a longer orbit and a brown dwarf are still possible | Gaia DR4: the orbit. I found nobody calling it a planet |
 
 ## Weak
@@ -54,7 +54,7 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 
 | Star | Weight (Jupiters) | Orbit (days) | What we know | Reported before by |
 |---|---|---|---|---|
-| [HD 88976](stars/TIC-73118372.md) | about 11 (9 to 12) | 1,148 | not a twin star: its pulses would arrive minutes early and late, and they keep time to seconds | Gaia DR4: the orbit. I found nobody calling it a planet |
+| [HIP 72505](stars/TIC-349312336.md) | 6 to 18 for the long orbit | 870 to 1,240 or about 44 | a 44-day orbit fits nearly as well as the three-year orbit and would imply a much heavier companion | I found no earlier report |
 | [TIC 238043609](stars/TIC-238043609.md) | about 12 | 596 | very clear wobble, but too bright for one star; two stars is the better guess | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 375872590](stars/TIC-375872590.md) | about 7 (6 to 11) | 1,455 | rather bright for one star; two stars is the better guess | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 20491723](stars/TIC-20491723.md) | about 5 (4 to 9) | 1,372 | real wobble, but the orbit depends on which data are used | Gaia DR4: the orbit. I found nobody calling it a planet |

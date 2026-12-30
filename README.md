@@ -4,10 +4,29 @@ I looked for planets around other stars in public data, mostly from NASA's TESS 
 
 Each star has its own page with the evidence, the doubts, and credit to anyone who spotted something about it before me.
 
-## Some interesting ones
+## How likely is a planet?
 
-- **[TIC 140215502](stars/TIC-140215502.md):** a likely planet, and maybe a second one
-- **[TOI-6526.01](stars/TIC-57694405.md):** its dips last much longer than they did in 2019, so something unseen may be tilting its orbit
+[All 36 systems by strength of evidence](ASSESSMENTS.md) · [How the checks work](METHOD.md) · [Download the data](planets.csv)
+
+| Assessment | Systems | Evidence |
+|---|---:|---|
+| [Very likely](ASSESSMENTS.md#very-likely) | 2 | Repeated transits and velocities agree on an orbit and a planetary mass. |
+| [Strong](ASSESSMENTS.md#strong) | 16 | Several checks favour a planet, with important questions still open. |
+| [Weak](ASSESSMENTS.md#weak) | 12 | A planet is possible, but the evidence is limited or ambiguous. |
+| [Brown dwarf candidates](ASSESSMENTS.md#brown-dwarf-candidates) | 2 | The estimated mass favours a brown dwarf. |
+| [Probably not planets](ASSESSMENTS.md#probably-not-planets) | 4 | A stellar explanation fits better. |
+
+Each star counts once. Even the highest rating does not mean a confirmed planet.
+
+## Possible second planets
+
+A public listing for one signal does not automatically cover another on the same star.
+
+| System | Main signal | Possible second planet |
+|---|---|---|
+| [TIC 140215502](stars/TIC-140215502.md) | **Strong** · Three dips follow one clock. | **Weak** · One previously reported dip in Sector 5 falls outside that pattern. |
+| [TIC 97975310](stars/TIC-97975310.md) | **Strong** · Dip A and the velocities support a planet. | **Strong** · Dip B has a different shape and the velocities favour two planets. Each has only one observed transit. |
+| [TIC 162031311](stars/TIC-162031311.md) | **Strong** · Four shallow dips with uneven timing. | **Weak** · Two deeper dips allow many orbits. A two-planet fit is possible but poorly constrained. |
 
 ## Which stars were already planet candidates?
 
@@ -15,13 +34,6 @@ Each star has its own page with the evidence, the doubts, and credit to anyone w
 - [No earlier public planet proposal found](OTHER-SEARCHES.md) covers 16 stars. Some had known wobbles. I found no earlier public report proposing a planet for the signal I checked.
 
 I counted a public candidate listing even for a single dip. Professional follow-up alone and Gaia orbits without a planet interpretation do not count as earlier planet proposals.
-
-## All 36 stars by current assessment
-
-- **[Candidates](CANDIDATES.md):** 6 stars that hold up well so far.
-- **[Still being checked](STILL-CHECKING.md):** 26 stars that need more work. Expect these to change.
-- **[Not planets](NOT-PLANETS.md):** 4 stars that are something else, or very probably are, and how that was found.
-- [How the checks work](METHOD.md), and [every star in one file](planets.csv).
 
 ## Found a mistake?
 

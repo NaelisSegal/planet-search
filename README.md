@@ -1,10 +1,6 @@
 # Planet search
 
-I looked for planets around other stars in public data, mostly from NASA's TESS space telescope. Many of these stars already had a transit reported by someone else: a small dip in the star's light when something passes in front of it. I looked for more dips, and tried to work out the orbit and what the object is. Others came from wobbles: the star itself moves a little as something goes round it. Most of those are in data from ESA's Gaia telescope. The analysis was done with AI (Claude).
-
-I also found hints of a second planet around three stars that already had a planet candidate. The strongest case is [TIC 97975310](stars/TIC-97975310.md), where two dips have different shapes and the star’s motion fits two planets better than one. The evidence is weaker for [TIC 140215502](stars/TIC-140215502.md) and [TIC 162031311](stars/TIC-162031311.md).
-
-Each star has its own page with the evidence, the doubts, and credit to anyone who spotted something about it before me.
+I searched public TESS and Gaia data for signs of planets with help from Claude. Around three stars already known to have a planet candidate, I found hints of a second planet. The evidence is strongest for [TIC 97975310](stars/TIC-97975310.md) and weaker for [TIC 140215502](stars/TIC-140215502.md) and [TIC 162031311](stars/TIC-162031311.md).
 
 ## How likely is a planet?
 

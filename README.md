@@ -1,8 +1,10 @@
 # Planet search
 
-I searched public TESS and Gaia data for signs of planets with help from Claude. Around three stars already known to have a planet candidate, I found hints of a second planet. The evidence is strongest for [TIC 97975310](stars/TIC-97975310.md) and weaker for [TIC 140215502](stars/TIC-140215502.md) and [TIC 162031311](stars/TIC-162031311.md).
+With help from Claude, I searched public observations of **36 star systems** for signs of planets. I looked for dips in starlight and changes in how stars move.
 
-## How likely is a planet?
+For [**4 strong and 8 weak candidates**](OTHER-SEARCHES.md), I found no earlier public report proposing a planet to explain the signal. Some of the orbits were already known. All 12 candidates need follow-up.
+
+## How strong is the evidence?
 
 [All 36 systems by strength of evidence](ASSESSMENTS.md) · [How the checks work](METHOD.md) · [Download the data](planets.csv)
 
@@ -19,9 +21,19 @@ Each star counts once. Even the highest rating does not mean a confirmed planet.
 ## Which planet candidates were reported earlier?
 
 - [Previously reported planet candidates](PREVIOUSLY-REPORTED.md) covers 21 stars. These include 20 catalogue candidates and one earlier planet forecast.
-- [No earlier public planet proposal found](OTHER-SEARCHES.md) covers 15 stars. Some had known wobbles or proposals for different orbits, as in [LP 816-60](stars/LP-816-60.md#an-earlier-candidate-farther-out). I found no earlier public report proposing a planet for the signal I checked.
+- [No earlier public planet proposal found](OTHER-SEARCHES.md) covers 15 stars. Alongside the 12 candidates above, I found one likely brown dwarf and two systems where a planet looks unlikely. Some stars had proposals for different orbits, as in [LP 816-60](stars/LP-816-60.md#an-earlier-candidate-farther-out).
 
 I counted single-dip candidates and explicit public planet forecasts even when the period was unknown. Professional follow-up alone and Gaia orbits without a planet interpretation do not count as earlier planet proposals.
+
+## Possible second planets
+
+Three of the 21 previously reported systems show hints of a second planet. The ratings below apply only to that additional signal.
+
+| Star | Evidence for a second planet | What I found |
+|---|---|---|
+| [TIC 97975310](stars/TIC-97975310.md) | **Strong** | The two dips have different shapes. Two planets fit the star’s measured velocities better than one, but each dip appeared only once. |
+| [TIC 140215502](stars/TIC-140215502.md) | **Weak** | Three dips follow a regular pattern. The earliest dip falls 9.4 days off that pattern. I found no repeat of it. |
+| [TIC 162031311](stars/TIC-162031311.md) | **Weak** | Four dips are shallow and two are deeper. The timing leaves 29 possible periods for the deeper pair. |
 
 ## Found a mistake?
 

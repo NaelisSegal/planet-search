@@ -2,6 +2,8 @@
 
 I looked for planets around other stars in public data, mostly from NASA's TESS space telescope. Many of these stars already had a transit reported by someone else: a small dip in the star's light when something passes in front of it. I looked for more dips, and tried to work out the orbit and what the object is. Others came from wobbles: the star itself moves a little as something goes round it. Most of those are in data from ESA's Gaia telescope. The analysis was done with AI (Claude).
 
+I also found hints of a second planet around three stars that already had a planet candidate. The strongest case is [TIC 97975310](stars/TIC-97975310.md), where two dips have different shapes and the star’s motion fits two planets better than one. The evidence is weaker for [TIC 140215502](stars/TIC-140215502.md) and [TIC 162031311](stars/TIC-162031311.md).
+
 Each star has its own page with the evidence, the doubts, and credit to anyone who spotted something about it before me.
 
 ## How likely is a planet?
@@ -17,16 +19,6 @@ Each star has its own page with the evidence, the doubts, and credit to anyone w
 | [Probably not planets](ASSESSMENTS.md#probably-not-planets) | 4 | A stellar explanation fits better. |
 
 Each star counts once. Even the highest rating does not mean a confirmed planet.
-
-## Possible second planets
-
-A public listing for one signal does not automatically cover another on the same star.
-
-| System | Main signal | Possible second planet |
-|---|---|---|
-| [TIC 140215502](stars/TIC-140215502.md) | **Strong** · Three dips follow one clock. | **Weak** · One previously reported dip in Sector 5 falls outside that pattern. |
-| [TIC 97975310](stars/TIC-97975310.md) | **Strong** · Dip A and the velocities support a planet. | **Strong** · Dip B has a different shape and the velocities favour two planets. Each has only one observed transit. |
-| [TIC 162031311](stars/TIC-162031311.md) | **Strong** · Four shallow dips with uneven timing. | **Weak** · Two deeper dips allow many orbits. A two-planet fit is possible but poorly constrained. |
 
 ## Which stars were already planet candidates?
 

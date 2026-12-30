@@ -4,7 +4,7 @@ With help from Claude, I searched public telescope data for planets around other
 
 This repository documents 36 systems from that search. For [4 strong and 8 weak candidates](OTHER-SEARCHES.md), I found no earlier public report proposing a planet to explain the signal.
 
-I also came across candidates that others had already reported. I included only the [21 systems](PREVIOUSLY-REPORTED.md) where I could add something new, such as another transit, a narrower range of possible orbits or a limit on the companion?s mass.
+I also came across candidates that others had already reported. I included only the [21 systems](PREVIOUSLY-REPORTED.md) where I could add something new, such as another transit, a narrower range of possible orbits or a limit on the companion’s mass.
 
 ## How strong is the evidence?
 

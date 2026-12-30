@@ -32,6 +32,7 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 | [TIC 162031311](stars/TIC-162031311.md) | 11.5 and 8.3 | open |  | Strong (four shallower dips)<br>Weak (two deeper dips). Four shallow dips and two deeper ones. Two interacting planets could explain the timing. | UBC planet search, 2025; coracle-us (Oct 2026): two of the six dips; A. Anand (25 Dec 2026) listed repeat events with several possible periods |  |
 | [TIC 100991578](stars/TIC-100991578.md) | 9.3 | 29 possible |  | weight unknown | Salinas 2025 (first dip); being followed; Planet Hunters volunteer paulearth (26 Dec 2026): the second dip |  |
 | [HIP 98645](stars/TIC-233297754.md) | 2.7 or 4 | 70.94 | 13 Jan | five dips on one clock; a companion star 1.7 arcsec away could be the one that dims | I found no earlier report of the dips |  |
+| [TIC 271650657](stars/TIC-271650657.md) | 3.4 | 82.5107 or 165.0214 | 5 Jan 04:00 | Three dips of about 0.12% last close to seven hours each. The pictures favour the bright star. Both periods fit. | I found no earlier public planet proposal for this signal | 1.1% or 0.9% |
 | [TOI-6526.01](stars/TIC-57694405.md) |  | 14.7 |  | dips growing, from 2-3 h (2021) to 3.6-4 h (2026) | TESS team; Planet Hunters volunteers marked dips in 2026; Phil Evans (ExoFOP): a May 2025 night that fits the longer length |  |
 
 | Star | Weight (Jupiters) | Orbit (days) | What we know | Reported before by |
@@ -46,6 +47,7 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 | Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | Score |
 |---|---|---|---|---|---|---|
 | [KIC 6960377 (TIC 271537520)](stars/TIC-271537520.md) | 1.3 | 12.86 |  | tiny dips in four years of Kepler data, only just stronger than chance | I found no earlier report |  |
+| [TIC 315906324](stars/TIC-315906324.md) | 3.3 | 62.6478 | 3 Feb 20:50 | Four dips keep time, but an eclipse on a faint star 4.4 arcsec north fits the pictures about as well. | I found no earlier public planet proposal for this signal | 1.8% |
 | [TIC 123763494](stars/TIC-123763494.md) | 11-15 | 24.09 | 20 Jan | ten dips on one clock, but V-shaped; tests favour a pair of stars | Hawthorn 2024 (two dips); coracle-us (Oct 2026): a third dip, and twice this orbit, in an unchecked list; A. Anand (25 Dec 2026): 48.19 or 24.10 days | 93% |
 | [TIC 326808653](stars/TIC-326808653.md) | 11 | 22 possible |  | second star 1.6 arcsec away | Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list |  |
 | [TIC 290948843](stars/TIC-290948843.md) | 3.5 | 26 possible |  | red dwarf 2.8 arcsec away | TSTPC 2025 |  |

@@ -1,0 +1,42 @@
+# Previously reported planet candidates
+
+These 20 stars had a public planet candidate before I analysed them. For 19, the [ExoFOP community list](https://exofop.ipac.caltech.edu/tess/download_ctoi.php?sort=ctoi&output=csv) marked the object as **PC** (planet candidate). The TESS team listed TOI-6526.01. A single dip can earn that label even when the orbit is unknown.
+
+I count the earlier signal on each star. A proposed second planet, a different period or evidence for a pair of stars can still be new. Telescope observations alone do not count as a public proposal.
+
+## Strong candidates
+
+| My analysis | Earlier public entry | What I found |
+|---|---|---|
+| [TIC 308211363](stars/TIC-308211363.md) | [CTOI 308211363.01](https://exofop.ipac.caltech.edu/tess/target.php?id=308211363) | I recovered a third dip in Sector 91 and fitted archival velocities. They favour 41.49 days and about 1.25 Jupiter masses. |
+| [TIC 394340183](stars/TIC-394340183.md) | [CTOI 394340183.01](https://exofop.ipac.caltech.edu/tess/target.php?id=394340183) | The velocities favour 72.44 days and about 1.7 Jupiter masses. The four dips arrive up to two hours early or late. |
+| [TIC 140215502](stars/TIC-140215502.md) | [CTOI 140215502.01](https://exofop.ipac.caltech.edu/tess/target.php?id=140215502) | Three dips fit one orbit. I tested whether the fourth could come from a second object and used velocities to limit the mass of the first. |
+| [TIC 455238504](stars/TIC-455238504.md) | [CTOI 455238504.01](https://exofop.ipac.caltech.edu/tess/target.php?id=455238504) | I measured a second dip in Sector 88. The velocities rule out a stellar companion on the orbits tested. |
+| [TIC 44024153](stars/TIC-44024153.md) | [CTOI 44024153.01](https://exofop.ipac.caltech.edu/tess/target.php?id=44024153) | Two faint Gaia observations favour a 28.84-day orbit. The period is still uncertain. |
+| [TIC 97975310](stars/TIC-97975310.md) | [CTOI 97975310.01](https://exofop.ipac.caltech.edu/tess/target.php?id=97975310) | The two dips have different shapes. A fit to the HARPS velocities suggests two planets, each lighter than Jupiter. |
+
+## Still being checked
+
+| My analysis | Earlier public entry | What I found |
+|---|---|---|
+| [TIC 48304182](stars/TIC-48304182.md) | [CTOI 48304182.01](https://exofop.ipac.caltech.edu/tess/target.php?id=48304182) | I found eight full and two partial dips. Two faint Gaia visits point to the target star. |
+| [TIC 119362383](stars/TIC-119362383.md) | [CTOI 119362383.01](https://exofop.ipac.caltech.edu/tess/target.php?id=119362383) | Three dips pin down a 62.862-day orbit. A brown dwarf remains possible. |
+| [TIC 233096001](stars/TIC-233096001.md) | [CTOI 233096001.01](https://exofop.ipac.caltech.edu/tess/target.php?id=233096001) | I tested the gaps in coverage and narrowed the list to four periods if the dips arrive on time. |
+| [TIC 24115048](stars/TIC-24115048.md) | [CTOI 24115048.01](https://exofop.ipac.caltech.edu/tess/target.php?id=24115048) | Sector 26 rules out 60.18 days, leaving seven possible periods. |
+| [TIC 162031311](stars/TIC-162031311.md) | [CTOI 162031311.01](https://exofop.ipac.caltech.edu/tess/target.php?id=162031311) | I found six dips of two depths and tested whether two interacting planets could explain the timing. |
+| [TIC 100991578](stars/TIC-100991578.md) | [CTOI 100991578.01](https://exofop.ipac.caltech.edu/tess/target.php?id=100991578) | I checked where the light was lost and estimated mass limits for the possible orbits. |
+| [TIC 123763494](stars/TIC-123763494.md) | [CTOI 123763494.01](https://exofop.ipac.caltech.edu/tess/target.php?id=123763494) | Ten dips favour 24.095 days over 48.19. Their shape suggests a small star. |
+| [TIC 326808653](stars/TIC-326808653.md) | [CTOI 326808653.01](https://exofop.ipac.caltech.edu/tess/target.php?id=326808653) | I checked the nearby companion and used LAMOST velocities to constrain the mass if the brighter star is being crossed. |
+| [TIC 290948843](stars/TIC-290948843.md) | [CTOI 290948843.01](https://exofop.ipac.caltech.edu/tess/target.php?id=290948843) | I compared the two shallow dips. Either star in the pair could be the source. |
+| [TIC 9939655](stars/TIC-9939655.md) | [CTOI 9939655.01](https://exofop.ipac.caltech.edu/tess/target.php?id=9939655) | I checked the second dip near the end of the data. Both dips seem too short for this star. |
+| [TIC 38005437](stars/TIC-38005437.md) | [CTOI 38005437.01](https://exofop.ipac.caltech.edu/tess/target.php?id=38005437) | I compared two mass estimates and tested how light from a hidden star could change them. A brown dwarf looks likely. |
+| [TIC 57694405](stars/TIC-57694405.md) | [TOI-6526.01](https://exofop.ipac.caltech.edu/tess/target.php?id=57694405) | I measured how the transits lengthened from 2019 to 2026. |
+
+## Probably not planets
+
+| My analysis | Earlier public entry | What I found |
+|---|---|---|
+| [TIC 411340162](stars/TIC-411340162.md) | [CTOI 411340162.01](https://exofop.ipac.caltech.edu/tess/target.php?id=411340162) | The alternating depths and timing point to an eclipsing pair of red dwarfs. |
+| [TIC 9844069](stars/TIC-9844069.md) | [CTOI 9844069.01](https://exofop.ipac.caltech.edu/tess/target.php?id=9844069) | I measured a third dip in Sector 108 and used Gaia to exclude six periods. The companion is probably a small star. |
+
+[How I checked the stars](METHOD.md) · [Back to the front page](README.md)

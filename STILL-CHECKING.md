@@ -1,9 +1,11 @@
 # Still being checked
 
+[See which stars were already public planet candidates](PREVIOUSLY-REPORTED.md)
+
 **These need more work, and what is written here may turn out to be wrong.** A star moves to another page once it is settled.
 
 - Size is in Earth widths. Jupiter is about 11.
-- "18 possible" under orbit means 18 different orbits still fit the dips.
+- "22 possible" under orbit means 22 different orbits still fit the dips.
 - Score is the chance of a false alarm from a tool called TRICERATOPS. Lower is better. Blank means not scored. [How to read it](METHOD.md#false-alarm-scores).
 
 ## Good so far, but open
@@ -12,14 +14,12 @@ Either a brown dwarf hasn't been ruled out, or too many orbits still fit.
 
 | Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | Score |
 |---|---|---|---|---|---|---|
-| [KIC 11229395 (TIC 48304182)](stars/TIC-48304182.md) | 10.6 | 32.58 | 19 Jan | ten dips; weight unknown | Salinas 2025 (first dip) | 4% (11% with a neighbour kept in) |
+| [KIC 11229395 (TIC 48304182)](stars/TIC-48304182.md) | 10.6 | 32.58 | 19 Jan | ten dips; weight unknown | Salinas 2025 (first dip); A. Anand (25 Dec 2026) listed a period of about 32.576 days | 4% (11% with a neighbour kept in) |
 | [TIC 119362383](stars/TIC-119362383.md) | 11.7 | 62.86 | 1 Mar | not a star (under 84 Jupiters) | TSTPC 2024 (one dip) | 3% |
 | [TIC 233096001](stars/TIC-233096001.md) | 7.3 | 315, 394, 788 or 1576 | 25 Jun 08:45 if 394, 12 Sep 03:58 if 315 | dips too short for a round orbit | Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list |  |
 | [TIC 24115048](stars/TIC-24115048.md) | 10 | seven, 67.7 to 541.6 | 14 Jan, 15 Apr 03:17 if 90.3, 14 Jul 09:44 if 180.5 or 90.3 | quiet star, no neighbour that matters | TSTPC 2025 (one dip); A. Anand (25 Dec 2026): second dip, in an automatic list |  |
-| [TIC 162031311](stars/TIC-162031311.md) | 11.5 and 8.3 | open |  | probably two planets | UBC planet search, 2025; coracle-us (Oct 2026): two of the six dips |  |
-| [TIC 162033431](stars/TIC-162033431.md) | 5.8 | 18 possible |  | real dips; the two shortest orbits are ruled out | Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list |  |
+| [TIC 162031311](stars/TIC-162031311.md) | 11.5 and 8.3 | open |  | probably two planets | UBC planet search, 2025; coracle-us (Oct 2026): two of the six dips; A. Anand (25 Dec 2026) listed repeat events with several possible periods |  |
 | [TIC 100991578](stars/TIC-100991578.md) | 9.3 | 29 possible |  | weight unknown | Salinas 2025 (first dip); being followed; Planet Hunters volunteer paulearth (26 Dec 2026): the second dip |  |
-| [TIC 416023266](stars/TIC-416023266.md) | 8.9 | 35 possible |  | unrelated star 7.3 arcsec away | Salinas 2025 (first dip) |  |
 | [HIP 98645](stars/TIC-233297754.md) | 2.7 or 4 | 70.94 | 13 Jan | five dips on one clock; a companion star 1.7 arcsec away could be the one that dims | I found no earlier report of the dips |  |
 
 ## Unclear
@@ -28,8 +28,6 @@ Either a brown dwarf hasn't been ruled out, or too many orbits still fit.
 |---|---|---|---|---|---|---|
 | [KIC 6960377 (TIC 271537520)](stars/TIC-271537520.md) | 1.3 | 12.86 |  | tiny dips in four years of Kepler data, only just stronger than chance | I found no earlier report |  |
 | [TIC 123763494](stars/TIC-123763494.md) | 11-15 | 24.09 | 20 Jan | ten dips on one clock, but V-shaped; tests favour a pair of stars | Hawthorn 2024 (two dips); coracle-us (Oct 2026): a third dip, and twice this orbit, in an unchecked list; A. Anand (25 Dec 2026): 48.19 or 24.10 days | 93% |
-| [TIC 357098189](stars/TIC-357098189.md) | 10-13 | 268 or 1341 | 11 Sep | dips far too short; may be two unrelated events | TSTPC 2025 (one dip) |  |
-| [TIC 424697634](stars/TIC-424697634.md) | 12.5 | 140.55 | 16 Jan | may be on a hidden companion star | TSTPC 2025 (one dip); Planet Hunters volunteers (2022): a nearby eclipsing pair |  |
 | [TIC 326808653](stars/TIC-326808653.md) | 11 | 22 possible |  | second star 1.6 arcsec away | Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list |  |
 | [TIC 290948843](stars/TIC-290948843.md) | 3.5 | 26 possible |  | red dwarf 2.8 arcsec away | TSTPC 2025 |  |
 | [TIC 9939655](stars/TIC-9939655.md) |  | open |  | dips too short, leaning no | Salinas 2025 (first dip) |  |
@@ -58,8 +56,6 @@ The wobbles are real, but it is not clear what makes them. For most, two nearly 
 | [TIC 375872590](stars/TIC-375872590.md) | about 7 (6 to 11) | 1,455 | rather bright for one star; two stars is the better guess | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 20491723](stars/TIC-20491723.md) | about 5 (4 to 9) | 1,372 | real wobble, but the orbit depends on which data are used | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 350444413](stars/TIC-350444413.md) | about 10 | 1,900 or longer | full orbit not seen yet; Gaia's own planet score is 0% | Gaia DR4: the orbit. I found nobody calling it a planet; Planet Hunters volunteer pcris (May 2019): one possible dip, unrelated to the wobble |
-| [TIC 257527144](stars/TIC-257527144.md) | about 8 (5 to 13) | 1,172 | faint red dwarf; loose orbit, and may be two stars | Gaia DR4: the orbit. I found nobody calling it a planet |
-| [TIC 51637701](stars/TIC-51637701.md) | about 10 (8 to 15) | 1,230 | faint red dwarf; brightness fits one star, but no second test | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [TIC 258975320](stars/TIC-258975320.md) | about 11 (8 to 17) | 1,326 | faint red dwarf; too bright for one star, so may be two | Gaia DR4: the orbit. I found nobody calling it a planet |
 
 ## Other systems

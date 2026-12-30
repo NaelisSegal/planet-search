@@ -9,7 +9,6 @@ I found no earlier public proposal that a planet explains these particular signa
 | Star | Current assessment | What I found |
 |---|---|---|
 | [TIC 233297754](stars/TIC-233297754.md) | **Strong** | five dips on one clock; a companion star 1.7 arcsec away could be the one that dims |
-| [TIC 84886519](stars/TIC-84886519.md) | **Strong** | very solid wobble, but the star is bright for one, so it may be two |
 | [TIC 313452324](stars/TIC-313452324.md) | **Strong** | bright star; twin unlikely from its brightness |
 | [TIC 349312336](stars/TIC-349312336.md) | **Strong** | wobble found twice with separate code; not in Gaia's orbit lists |
 | [TIC 144522711](stars/TIC-144522711.md) | **Strong** | not two equal stars; a longer orbit and a brown dwarf are still possible |
@@ -25,7 +24,7 @@ I found no earlier public proposal that a planet explains these particular signa
 | [TIC 20491723](stars/TIC-20491723.md) | **Weak** | real wobble, but the orbit depends on which data are used |
 | [TIC 350444413](stars/TIC-350444413.md) | **Weak** | full orbit not seen yet; Gaia's own planet score is 0% |
 | [TIC 258975320](stars/TIC-258975320.md) | **Weak** | faint red dwarf; too bright for one star, so may be two |
-| [LP 816-60](stars/LP-816-60.md) | **Weak** | a wobble in the star's speed, steady from 2013 to 2020; at least 2.4 Earth masses if a planet; weaker with one telescope alone |
+| [LP 816-60](stars/LP-816-60.md) | **Weak** | an 11.85-day wobble in the star’s speed, distinct from the [wider companion proposed earlier](stars/LP-816-60.md#an-earlier-candidate-farther-out) |
 
 ## Brown dwarf candidates
 

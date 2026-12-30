@@ -1,6 +1,6 @@
 # Previously reported planet candidates
 
-These 20 stars had a public planet candidate before I analysed them. For 19, the [ExoFOP community list](https://exofop.ipac.caltech.edu/tess/download_ctoi.php?sort=ctoi&output=csv) marked the object as **PC** (planet candidate). The TESS team listed TOI-6526.01. A single dip can earn that label even when the orbit is unknown.
+I found earlier planet proposals for 21 stars. For 19, the [ExoFOP community list](https://exofop.ipac.caltech.edu/tess/download_ctoi.php?sort=ctoi&output=csv) marked the object as **PC** (planet candidate). The TESS team listed TOI-6526.01. For TIC 84886519, dr4cast predicted a possible planetary companion without specifying a period. I count that tentative forecast separately from formal candidate catalogues.
 
 I count the earlier signal on each star. A proposed second planet, a different period or evidence for a pair of stars can still be new. Telescope observations alone do not count as a public proposal.
 
@@ -17,6 +17,7 @@ I count the earlier signal on each star. A proposed second planet, a different p
 
 | Star | Current assessment | Earlier public entry | What I found |
 |---|---|---|---|
+| [TIC 84886519](stars/TIC-84886519.md) | **Strong** | [dr4cast, rank 486](https://github.com/Script-hpp/dr4cast/blob/v1.0/release/v1/list2_planets.csv#L494) (25 Sep 2026) | Gaia listed a 917-day orbit. My fit gives 918 days and about 3.3 Jupiter masses if the companion is dark. Two stars could also explain the wobble. |
 | [TIC 140215502](stars/TIC-140215502.md) | **Strong** (three matching dips)<br>**Weak** (Sector 5 dip) | [CTOI 140215502.01](https://exofop.ipac.caltech.edu/tess/target.php?id=140215502) | Three dips fit one orbit. I tested whether the fourth could come from a second object and used velocities to limit the mass of the first. |
 | [TIC 455238504](stars/TIC-455238504.md) | **Strong** | [CTOI 455238504.01](https://exofop.ipac.caltech.edu/tess/target.php?id=455238504) | I measured a second dip in Sector 88. The velocities rule out a stellar companion on the orbits tested. |
 | [TIC 44024153](stars/TIC-44024153.md) | **Strong** | [CTOI 44024153.01](https://exofop.ipac.caltech.edu/tess/target.php?id=44024153) | Two faint Gaia observations favour a 28.84-day orbit. The period is still uncertain. |

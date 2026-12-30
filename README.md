@@ -16,12 +16,12 @@ I searched public TESS and Gaia data for signs of planets with help from Claude.
 
 Each star counts once. Even the highest rating does not mean a confirmed planet.
 
-## Which stars were already planet candidates?
+## Which planet candidates were reported earlier?
 
-- [Previously reported planet candidates](PREVIOUSLY-REPORTED.md) covers 20 stars. Each entry links to the public candidate record and explains what I found.
-- [No earlier public planet proposal found](OTHER-SEARCHES.md) covers 16 stars. Some had known wobbles. I found no earlier public report proposing a planet for the signal I checked.
+- [Previously reported planet candidates](PREVIOUSLY-REPORTED.md) covers 21 stars. These include 20 catalogue candidates and one earlier planet forecast.
+- [No earlier public planet proposal found](OTHER-SEARCHES.md) covers 15 stars. Some had known wobbles or proposals for different orbits, as in [LP 816-60](stars/LP-816-60.md#an-earlier-candidate-farther-out). I found no earlier public report proposing a planet for the signal I checked.
 
-I counted a public candidate listing even for a single dip. Professional follow-up alone and Gaia orbits without a planet interpretation do not count as earlier planet proposals.
+I counted single-dip candidates and explicit public planet forecasts even when the period was unknown. Professional follow-up alone and Gaia orbits without a planet interpretation do not count as earlier planet proposals.
 
 ## Found a mistake?
 

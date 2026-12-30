@@ -36,7 +36,7 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 
 | Star | Weight (Jupiters) | Orbit (days) | What we know | Reported before by |
 |---|---|---|---|---|
-| [TIC 84886519](stars/TIC-84886519.md) | 3.3 | 917 | very solid wobble, but the star is bright for one, so it may be two | Gaia DR4: the orbit. I found nobody calling it a planet |
+| [TIC 84886519](stars/TIC-84886519.md) | 3.3 | 917 | very solid wobble, but the star is bright for one, so it may be two | [dr4cast, rank 486](https://github.com/Script-hpp/dr4cast/blob/v1.0/release/v1/list2_planets.csv#L494) (25 Sep 2026) predicted a possible planet without a period. Gaia DR4 listed the orbit. |
 | [HIP 64527](stars/TIC-313452324.md) | 7 to 12 | 1,218 | bright star; twin unlikely from its brightness | Gaia DR4: the orbit. I found nobody calling it a planet |
 | [HIP 72505](stars/TIC-349312336.md) | 6 to 18 | 870 to 1,240 | wobble found twice with separate code; not in Gaia's orbit lists | I found no earlier report |
 | [HIP 15834](stars/TIC-144522711.md) | about 8 to 9 (7 to 13) | 1,089 | not two equal stars; a longer orbit and a brown dwarf are still possible | Gaia DR4: the orbit. I found nobody calling it a planet |
@@ -50,7 +50,7 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 | [TIC 326808653](stars/TIC-326808653.md) | 11 | 22 possible |  | second star 1.6 arcsec away | Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list |  |
 | [TIC 290948843](stars/TIC-290948843.md) | 3.5 | 26 possible |  | red dwarf 2.8 arcsec away | TSTPC 2025 |  |
 | [TIC 9939655](stars/TIC-9939655.md) |  | open |  | dips too short, leaning no | Salinas 2025 (first dip) |  |
-| [LP 816-60](stars/LP-816-60.md) |  | 11.85 |  | a wobble in the star's speed, steady from 2013 to 2020; at least 2.4 Earth masses if a planet; weaker with one telescope alone | I found no earlier report of this period; a SPIRou team has watched the star since April 2025, data not public yet |  |
+| [LP 816-60](stars/LP-816-60.md) |  | 11.85 |  | a wobble in the star's speed, steady from 2013 to 2020; at least 2.4 Earth masses if a planet; weaker with one telescope alone | [Destriez et al. (2026)](https://arxiv.org/pdf/2610.31006#page=45) proposed a much wider companion. I found no earlier report of the 11.85-day signal. |  |
 
 | Star | Weight (Jupiters) | Orbit (days) | What we know | Reported before by |
 |---|---|---|---|---|

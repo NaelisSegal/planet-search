@@ -35,6 +35,7 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 | [TIC 271650657](stars/TIC-271650657.md) | 3.4 | 82.5107 or 165.0214 | 5 Jan 04:00 | Three dips of about 0.12% last close to seven hours each. The pictures favour the bright star. Both periods fit. | I found no earlier public planet proposal for this signal | 1.1% or 0.9% |
 | [TIC 315906324](stars/TIC-315906324.md) | 3.3 | 62.6478 | 3 Feb 20:50 | Four dips keep time. The faint star 4.4 arcsec north is too dim to cause them. One dip is shallower than the others, and a closer hidden companion is still possible. | I found no earlier public planet proposal for this signal | 1.8% |
 | [TOI-6526.01](stars/TIC-57694405.md) |  | 14.7 |  | dips growing, from 2-3 h (2021) to 3.6-4 h (2026) | TESS team; Planet Hunters volunteers marked dips in 2026; Phil Evans (ExoFOP): a May 2025 night that fits the longer length |  |
+| [TOI-699.03](stars/TIC-149302744.md) | 2.9 | 77.714 | 18 Mar 06:40 | Eleven shallow dips, all present. The listed period of 672.6 days looks wrong. Under about 20 Jupiters from Gaia's speeds. | TESS team (July 2021), at 672.6 days; the Astra project's automatic table (13 Dec 2026) has 77.71 days |  |
 
 | Star | Weight (Jupiters) | Orbit (days) | What we know | Reported before by |
 |---|---|---|---|---|

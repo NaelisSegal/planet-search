@@ -1,6 +1,6 @@
 # Previously reported planet candidates
 
-I found earlier planet proposals for 21 stars. For 19, the [ExoFOP community list](https://exofop.ipac.caltech.edu/tess/download_ctoi.php?sort=ctoi&output=csv) marked the object as PC (planet candidate). The TESS team listed TOI-6526.01. For TIC 84886519, dr4cast predicted a possible planetary companion without specifying a period. I count that tentative forecast separately from formal candidate catalogues.
+I found earlier planet proposals for 22 stars. For 19, the [ExoFOP community list](https://exofop.ipac.caltech.edu/tess/download_ctoi.php?sort=ctoi&output=csv) marked the object as PC (planet candidate). The TESS team listed TOI-6526.01 and TOI-699.03. For TIC 84886519, dr4cast predicted a possible planetary companion without specifying a period. I count that tentative forecast separately from formal candidate catalogues.
 
 I count the earlier signal on each star. A proposed second planet, a different period or evidence for a pair of stars can still be new. Telescope observations alone do not count as a public proposal.
 
@@ -29,6 +29,7 @@ I count the earlier signal on each star. A proposed second planet, a different p
 | [TIC 162031311](stars/TIC-162031311.md) | Strong (four shallower dips)<br>Weak (two deeper dips) | [CTOI 162031311.01](https://exofop.ipac.caltech.edu/tess/target.php?id=162031311) | I found six dips of two depths and tested whether two interacting planets could explain the timing. |
 | [TIC 100991578](stars/TIC-100991578.md) | Strong | [CTOI 100991578.01](https://exofop.ipac.caltech.edu/tess/target.php?id=100991578) | I checked where the light was lost and estimated mass limits for the possible orbits. |
 | [TIC 57694405](stars/TIC-57694405.md) | Strong | [TOI-6526.01](https://exofop.ipac.caltech.edu/tess/target.php?id=57694405) | I measured how the transits lengthened from 2019 to 2026. |
+| [TIC 149302744](stars/TIC-149302744.md) | Strong | [TOI-699.03](https://exofop.ipac.caltech.edu/tess/target.php?id=149302744) | Eleven dips favour 77.71 days over the listed 672.6. That period was already in the Astra project's automatic table. I found it separately and checked it. |
 
 ## Weak
 

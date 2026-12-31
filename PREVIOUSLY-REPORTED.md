@@ -30,7 +30,7 @@ I count the earlier signal on each star. A proposed second planet, a different p
 | [TIC 100991578](stars/TIC-100991578.md) | Strong | [CTOI 100991578.01](https://exofop.ipac.caltech.edu/tess/target.php?id=100991578) | I checked where the light was lost and estimated mass limits for the possible orbits. |
 | [TIC 57694405](stars/TIC-57694405.md) | Strong | [TOI-6526.01](https://exofop.ipac.caltech.edu/tess/target.php?id=57694405) | I measured how the transits lengthened from 2019 to 2026. |
 | [TIC 149302744](stars/TIC-149302744.md) | Strong | [TOI-699.03](https://exofop.ipac.caltech.edu/tess/target.php?id=149302744) | Eleven dips favour 77.71 days over the listed 672.6. NASA's automatic signal list already had that period in 2023. I found it separately and checked it. |
-| [TIC 49066806](stars/TIC-49066806.md) | Strong (5.33 days)<br>Weak (27.65 days) | [TOI-6530.01](https://exofop.ipac.caltech.edu/tess/target.php?id=49066806) | Three extra dips fit a possible second planet every 27.65 days. Twice it crossed at the same time as the first. |
+| [TIC 49066806](stars/TIC-49066806.md) | Strong (5.33 days)<br>Strong (27.65 days) | [TOI-6530.01](https://exofop.ipac.caltech.edu/tess/target.php?id=49066806) | Three extra dips fit a possible second planet every 27.65 days. Twice it crossed at the same time as the first. |
 
 ## Weak
 

@@ -36,7 +36,7 @@ Four of the 23 previously reported systems show hints of a second planet. The ra
 | [TIC 97975310](stars/TIC-97975310.md) | Strong | The two dips have different shapes. Two planets fit the star’s measured velocities better than one, but each dip appeared only once. |
 | [TIC 140215502](stars/TIC-140215502.md) | Weak | Three dips follow a regular pattern. The earliest dip falls 9.4 days off that pattern. I found no repeat of it. |
 | [TIC 162031311](stars/TIC-162031311.md) | Weak | Four dips are shallow and two are deeper. The timing leaves 29 possible periods for the deeper pair. |
-| [TOI-6530](stars/TIC-49066806.md) | Weak | Three extra dips fit a 27.65-day orbit. Twice they came while the first planet was also crossing. |
+| [TOI-6530](stars/TIC-49066806.md) | Strong | Three extra dips fit a 27.65-day orbit. Twice they came while the first planet was also crossing. |
 
 ## Found a mistake?
 

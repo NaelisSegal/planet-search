@@ -6,20 +6,20 @@ These ratings describe the evidence for a planet. Even Very likely falls short o
 - Strong means several checks support a planet, but the mass, orbit or source of the signal may still be uncertain.
 - Weak means a planet is possible, but the observations are sparse or another explanation fits about as well or better. The dip or wobble itself can be real.
 
-Size is in Earth diameters. A count such as “22 possible” gives the number of periods that still fit. The [false-alarm score](METHOD.md#false-alarm-scores) comes from TRICERATOPS. A blank means no score. [Wobble masses](METHOD.md#stars-found-by-their-wobble) assume a dark companion.
+Size is in Earth diameters. A count such as “22 possible” gives the number of periods that still fit. The [false-alarm chance](METHOD.md#all-the-scores) comes from TRICERATOPS. A blank means no score. [Wobble masses](METHOD.md#stars-found-by-their-wobble) assume a dark companion.
 
 [Earlier public candidates](PREVIOUSLY-REPORTED.md) · [Other searches](OTHER-SEARCHES.md) · [All measurements](planets.csv)
 
 ## Very likely
 
-| Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | Score |
+| Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | False-alarm chance |
 |---|---|---|---|---|---|---|
 | [TIC 308211363](stars/TIC-308211363.md) | 11.0 | 41.49 | 6 Feb | 1.25 Jupiters from public speeds; stretched orbit | R. Brahm (WINE), ExoFOP, Dec 2020 (single transit); E. Roske (mass limit); D. Jütte (25 Dec 2026) linked the first two dips; A. Anand (25 Dec 2026) listed two dips and 22 possible periods | 1.4% |
 | [TIC 394340183](stars/TIC-394340183.md) | 12 | 72.44 | 11 Jan | 1.7 Jupiters from public speeds; dips hours off beat | Hawthorn 2024; TSTPC; several teams weighing it; A. Anand (25 Dec 2026) listed four dips and eight possible periods, including 72.44 days |  |
 
 ## Strong
 
-| Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | Score |
+| Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | False-alarm chance |
 |---|---|---|---|---|---|---|
 | [TIC 140215502](stars/TIC-140215502.md) | 6.2 | 148.66 (or 297, 99, 74) | 18 Jan 21:03 if 148.66 or 74 | Strong (three matching dips)<br>Weak (Sector 5 dip). Three dips fit one orbit. The single Sector 5 dip may come from a second planet. | S32 dip on ExoFOP 2021; Hawthorn 2024 (S5 and S32 dips as a pair); two teams follow it at 146.78 d; coracle-us (Oct 2026): the S87 and S107 dips and these orbits, as one option | 5-8% |
 | [TIC 455238504](stars/TIC-455238504.md) | 11.8 | 47 possible | TESS is watching until mid January | public speeds rule out a star | R. Brahm (WINE), ExoFOP, Dec 2020 (single transit, planet candidate) |  |
@@ -45,7 +45,7 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 
 ## Weak
 
-| Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | Score |
+| Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | False-alarm chance |
 |---|---|---|---|---|---|---|
 | [KIC 6960377 (TIC 271537520)](stars/TIC-271537520.md) | 1.3 | 12.86 |  | tiny dips in four years of Kepler data, only just stronger than chance | I found no earlier report |  |
 | [TIC 123763494](stars/TIC-123763494.md) | 11-15 | 24.09 | 20 Jan | ten dips on one clock, but V-shaped; tests favour a pair of stars | Hawthorn 2024 (two dips); coracle-us (Oct 2026): a third dip, and twice this orbit, in an unchecked list; A. Anand (25 Dec 2026): 48.19 or 24.10 days | 93% |
@@ -65,14 +65,14 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 
 ## Brown dwarf candidates
 
-| Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | Score |
+| Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | False-alarm chance |
 |---|---|---|---|---|---|---|
 | [TIC 38005437](stars/TIC-38005437.md) |  | 2.12 |  | probably a brown dwarf, about 56 Jupiters (48-65) from Gaia's speeds, 36 (28-47) from the stretching of the star | UAN working group on ExoFOP, 2024 (one dip); Gaia DR4: the speeds orbit and a lower limit of about 47 Jupiters; NASA's pipeline: the 2.116 day dips; El-Badry et al. 2021: a faint companion star |  |
 | [TIC 422451821](stars/TIC-422451821.md) |  | 1,756 |  | probably a brown dwarf, about 16 to 19 Jupiters from the star's wobble; its pulses rule out two equal stars | Gaia DR4: the orbit |  |
 
 ## Probably not planets
 
-| Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | Score |
+| Star | Size | Orbit (days) | Next dip (UT, 2027) | What we know | Reported before by | False-alarm chance |
 |---|---|---|---|---|---|---|
 | [TIC 411340162](stars/TIC-411340162.md) |  |  |  | red dwarf pair 0.38 arcsec from the star | TSTPC 2025; A. Anand (25 Dec 2026) listed repeat events with a possible spacing of 731.23 days |  |
 | [TIC 9844069](stars/TIC-9844069.md) | 17-20 | 22 possible |  | most likely a small star; too wide for a planet | Hawthorn 2024 (two dips); A. Anand (25 Dec 2026) listed two dips and 34 possible periods |  |

@@ -40,25 +40,26 @@ To see whether the scores mean anything here, 49 known planets and 25 known fake
 | 1.5% to 50% | 23 | 8 |
 | over 50% | 1 | 14 |
 
-The lists show every score. A star's own page shows it only if it is under 1.5%.
+So a low score is support, not proof, and a score over 50% is a strong warning. The tool can't tell a planet from a brown dwarf of the same size.
 
-So a low score is support, not proof, and a score over 50% is a strong warning. The tool can't tell a planet from a brown dwarf of the same size. A range means the score depends on which orbit is right. For TIC 44024153 the two numbers are with and without a sharp image.
+### All the scores
 
-## Two repeat signals checked in December 2026
+| Star | Rating | False-alarm chance |
+|---|---|---|
+| [TIC 271650657](stars/TIC-271650657.md) | Strong | 1.1% at 82.51 days, 0.9% at 165.02 days |
+| [TIC 308211363](stars/TIC-308211363.md) | Very likely | 1.4%, but repeat runs varied a lot |
+| [TIC 315906324](stars/TIC-315906324.md) | Strong | 1.8% |
+| [TIC 119362383](stars/TIC-119362383.md) | Strong | 3% |
+| [TIC 44024153](stars/TIC-44024153.md) | Strong | 4%, or 18% without a sharp image |
+| [KIC 11229395 (TIC 48304182)](stars/TIC-48304182.md) | Strong | 4%, or 11% with a neighbour kept in |
+| [TIC 140215502](stars/TIC-140215502.md) | Strong | 5-8%, depending on which orbit is right |
+| [TIC 123763494](stars/TIC-123763494.md) | Weak | 93% |
 
-With help from Codex, I used TRICERATOPS 1.1.0 on TESS-SPOC aperture light. I aligned each dip by its measured centre, removed local trends and combined the measurements in half-hour bins. The model takes account of light from other stars in the aperture. I used the TESS Input Catalog and a Gaia DR3 sample of field stars. The two faint Gaia sources discussed on the star pages are absent from the TESS catalogue I used. The scores cannot settle whether either source is eclipsing.
+Every other star has no score. Small differences between scores don't mean much, and all of them assume the dips are real.
 
-The lists give the standard calculation, averaging each scenario’s evidence across 20 runs of 200,000 draws before combining the scenarios. I also checked the calculation by sampling more of the orbits that would cross the star, with weights to account for that choice.
+<a id="two-repeat-signals-checked-in-december-2026"></a>
 
-| Target | Period (days) | Standard | Weighted check | More companion samples |
-|---|---:|---:|---:|---:|
-| [TIC 315906324](stars/TIC-315906324.md) | 62.6478 | 1.80% | 1.98% | 2.23% |
-| [TIC 271650657](stars/TIC-271650657.md) | 82.5107 | 1.06% | 0.85% | 1.06% |
-| [TIC 271650657](stars/TIC-271650657.md) | 165.0214 | 0.93% | 1.65% | 1.44% |
-
-The last column repeats five of the main scenarios with ten million draws each. They cover a planet on the target, a planet on the target with a companion present, and a planet or eclipsing pair on a bound companion, including the double-period case. Other scenarios keep their standard estimates. These checks use the same light curves and assumptions.
-
-For TIC 271650657 the scores appear in the same order as the periods. The longer orbit falls on different sides of 1.5% across these calculations. The scores cannot tell us which period is right. These scores assume a real eclipse or transit and cannot measure the chance that stellar activity or noise mimicked one.
+TIC 271650657 and TIC 315906324 were scored later than the others, with the same tool but in a separate run. The settings and extra calculations are in [their own file](false-alarm-checks.md).
 
 ## Where things come from
 

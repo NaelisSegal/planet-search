@@ -10,6 +10,7 @@ I found no earlier public proposal that a planet explains these particular signa
 |---|---|---|
 | [TIC 233297754](stars/TIC-233297754.md) | Strong | five dips on one clock; a companion star 1.7 arcsec away could be the one that dims |
 | [TIC 271650657](stars/TIC-271650657.md) | Strong | Three dips of about 0.12% last close to seven hours each. The pictures favour the bright star. Both periods fit. |
+| [TIC 315906324](stars/TIC-315906324.md) | Strong | Four dips keep time. The faint star 4.4 arcsec north is too dim to cause them. One dip is shallower than the others, and a closer hidden companion is still possible. |
 | [TIC 313452324](stars/TIC-313452324.md) | Strong | bright star; twin unlikely from its brightness |
 | [TIC 73118372](stars/TIC-73118372.md) | Strong | pulse timing makes a pair of equal stars unlikely but still allows a low-mass brown dwarf |
 | [TIC 144522711](stars/TIC-144522711.md) | Strong | not two equal stars; a longer orbit and a brown dwarf are still possible |
@@ -18,14 +19,13 @@ I found no earlier public proposal that a planet explains these particular signa
 
 ### Promising but uncertain
 
-I think a planet is a plausible explanation for each of these five signals, but I'm still unsure what causes them.
+I think a planet is a plausible explanation for each of these four signals, but I'm still unsure what causes them.
 
 | Star | Current assessment | What I found |
 |---|---|---|
 | [LP 816-60](stars/LP-816-60.md) | Weak | The 11.85-day wobble in the star's speed is distinct from the [wider companion proposed earlier](stars/LP-816-60.md#an-earlier-candidate-farther-out). Activity on the star could still explain it. |
 | [TIC 20491723](stars/TIC-20491723.md) | Weak | The wobble looks real, but the orbit depends on which observations are used. |
 | [KIC 6960377 (TIC 271537520)](stars/TIC-271537520.md) | Weak | The tiny dips in four years of Kepler data barely stand out from the noise. |
-| [TIC 315906324](stars/TIC-315906324.md) | Weak | Four dips keep time, but an eclipse on a faint star 4.4 arcsec north fits the pictures about as well. |
 | [HIP 72505 (TIC 349312336)](stars/TIC-349312336.md) | Weak | A 44-day orbit fits nearly as well as the three-year orbit and would imply a much heavier companion. |
 
 ### Less likely to be planets

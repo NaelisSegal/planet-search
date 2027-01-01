@@ -1,6 +1,6 @@
 # How likely is a planet?
 
-These ratings describe the evidence for a planet. Even Very likely falls short of confirmation. A system appears once under its main signal. For four systems I also rate a possible second planet.
+These ratings describe the evidence for a planet. Even Very likely falls short of confirmation. A system appears once under its main signal. For three systems I also rate a possible second planet.
 
 - Very likely means repeated transits and radial velocities agree on an orbit and give a planetary mass.
 - Strong means several checks support a planet, but the mass, orbit or source of the signal may still be uncertain.
@@ -36,7 +36,6 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 | [TIC 315906324](stars/TIC-315906324.md) | 3.3 | 62.6478 | 3 Feb 20:50 | Four dips keep time. The faint star 4.4 arcsec north is too dim to cause them. One dip is shallower than the others, and a closer hidden companion is still possible. | I found no earlier public planet proposal for this signal | 1.8% |
 | [TOI-6526.01](stars/TIC-57694405.md) |  | 14.7 |  | dips growing, from 2-3 h (2021) to 3.6-4 h (2026) | TESS team; Planet Hunters volunteers marked dips in 2026; Phil Evans (ExoFOP): a May 2025 night that fits the longer length |  |
 | [TOI-699.03](stars/TIC-149302744.md) | 2.9 | 77.714 | 18 Mar 06:40 | Eleven shallow dips, all present. The listed period of 672.6 days looks wrong. Under about 20 Jupiters from Gaia's speeds. | TESS team (July 2021), at 672.6 days; NASA's automatic signal list (2023) and the Astra project's table (13 Dec 2026) have 77.71 days |  |
-| [TOI-6530](stars/TIC-49066806.md) | 2.8 and 3.8 | 5.3328 and 27.652 | 13 Jan 19:00 for 27.652 | Strong (5.33 days)<br>Strong (27.65 days). Three extra dips fit a possible second planet every 27.65 days. Twice both crossed at once. Gaia's speeds keep both well under a star's weight. | TESS team (June 2023): the 5.33-day signal. I found no earlier report of the 27.65-day one |  |
 
 | Star | Weight (Jupiters) | Orbit (days) | What we know | Reported before by |
 |---|---|---|---|---|

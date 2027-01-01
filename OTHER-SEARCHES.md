@@ -22,7 +22,7 @@ I found no earlier public proposal that a planet explains these particular signa
 
 ### Promising but uncertain
 
-I think a planet is a plausible explanation for each of these five signals, but I'm still unsure what causes them.
+I think a planet is a plausible explanation for each of these six signals, but I'm still unsure what causes them.
 
 | Star | Current assessment | What I found |
 |---|---|---|
@@ -31,6 +31,7 @@ I think a planet is a plausible explanation for each of these five signals, but 
 | [TIC 20491723](stars/TIC-20491723.md) | Weak | The wobble looks real, but the orbit depends on which observations are used. |
 | [KIC 6960377 (TIC 271537520)](stars/TIC-271537520.md) | Weak | The tiny dips in four years of Kepler data barely stand out from the noise. |
 | [HIP 72505 (TIC 349312336)](stars/TIC-349312336.md) | Weak | A 44-day orbit fits nearly as well as the three-year orbit and would imply a much heavier companion. |
+| [TIC 57255836](stars/TIC-57255836.md) | Weak | Five shallow dips over four years keep time on a small red star 29 parsecs away. It would get about 0.8 times Earth's light. But 3 of 6,500 scrambled copies of the star's own light did as well, and I searched thousands of stars, so chance is a real possibility. |
 
 ### Less likely to be planets
 

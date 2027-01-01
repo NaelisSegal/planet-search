@@ -56,6 +56,7 @@ Size is in Earth diameters. A count such as “22 possible” gives the number o
 | [TIC 326808653](stars/TIC-326808653.md) | 11 | 22 possible |  | second star 1.6 arcsec away | Salinas 2025 (first dip); A. Anand (25 Dec 2026): second dip, in an automatic list |  |
 | [TIC 290948843](stars/TIC-290948843.md) | 3.5 | 26 possible |  | red dwarf 2.8 arcsec away | TSTPC 2025 |  |
 | [TIC 9939655](stars/TIC-9939655.md) |  | open |  | dips too short, leaning no | Salinas 2025 (first dip) |  |
+| [TIC 57255836](stars/TIC-57255836.md) | about 1.2 | 24.3524 | 23 Jan 15:30 | Five shallow dips over four years keep time on a small red star 29 parsecs away. It would get about 0.8 times Earth's light. But 3 of 6,500 scrambled copies of the star's own light did as well, and I searched thousands of stars, so chance is a real possibility. | I found no earlier public planet proposal for this signal |  |
 | [LP 816-60](stars/LP-816-60.md) |  | 11.85 |  | a wobble in the star's speed, steady from 2013 to 2020; at least 2.4 Earth masses if a planet; weaker with one telescope alone | [Destriez et al. (2026)](https://arxiv.org/pdf/2610.31006#page=45) proposed a much wider companion. I found no earlier report of the 11.85-day signal. |  |
 | [TIC 38518297](stars/TIC-38518297.md) | about 2.2 | 71.853 | 26 Jan 20:50 | Eight shallow dips over seven years, one at every usable time, and no neighbour fits. But their depths vary a lot, and our stricter check called the set too weak. | I found no earlier public planet proposal for this signal |  |
 

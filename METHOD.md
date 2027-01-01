@@ -24,6 +24,14 @@ For a few stars there was a third test: two stars should show wide or split line
 
 These all rest on Gaia's data. Speeds from a telescope on the ground would confirm or sink them.
 
+## The January 2027 search
+
+In January 2027, with help from Claude, I searched the TESS light of 19,735 stars for repeating dips, and then another 3,750 small red stars. I used two programs written for this. One models the star's own changes and adds up all the dips a period predicts. The other uses a small neural network to judge each dip. It went through 17,782 of the first group of stars.
+
+To see how often the search fools itself, the first program also ran on the same light upside down, and on copies with the sectors slid out of step. Real planets can't show up in either. At its loosest setting this was sobering: it listed 191 real stars, 219 upside down and 140 slid. Only the strongest signals stood out. At a score of 18.7 or more it listed 34 real stars, 3 upside down and none slid, and 23 of the 34 were already known or in somebody's automatic list.
+
+About 80 leads then went through checks for shared glitches, shorter periods and neighbouring stars. Most failed or stayed unclear. I measured the remaining ones again with separate code, and dropped any that somebody else had already reported.
+
 ## Gaia planet scores
 
 The [Gaia DR4 catalogue](https://arxiv.org/pdf/2612.15775#page=3) gives some stars a planet candidate score. It uses the star’s brightness and colour and the mass estimate to assess whether the star is on the main sequence with a dark companion below 20 Jupiter masses. The score uses a higher mass limit than the 13 Jupiters used here and leaves out follow-up observations such as pulse timings.

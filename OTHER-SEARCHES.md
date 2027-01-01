@@ -11,6 +11,7 @@ I found no earlier public proposal that a planet explains these particular signa
 | [TIC 233297754](stars/TIC-233297754.md) | Strong | five dips on one clock; a companion star 1.7 arcsec away could be the one that dims |
 | [TIC 271650657](stars/TIC-271650657.md) | Strong | Three dips of about 0.12% last close to seven hours each. The pictures favour the bright star. Both periods fit. |
 | [TIC 315906324](stars/TIC-315906324.md) | Strong | Four dips keep time. The faint star 4.4 arcsec north is too dim to cause them. One dip is shallower than the others, and a closer hidden companion is still possible. |
+| [TIC 414828178](stars/TIC-414828178.md) | Strong | Nine shallow dips keep time, and two versions of the TESS data agree. A sharp image shows no close companion and Gaia's speeds keep it under about 7 Jupiters. The star is active and every dip is weak by itself. |
 | [TIC 313452324](stars/TIC-313452324.md) | Strong | bright star; twin unlikely from its brightness |
 | [TIC 73118372](stars/TIC-73118372.md) | Strong | pulse timing makes a pair of equal stars unlikely but still allows a low-mass brown dwarf |
 | [TIC 144522711](stars/TIC-144522711.md) | Strong | not two equal stars; a longer orbit and a brown dwarf are still possible |

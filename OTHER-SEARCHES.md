@@ -12,7 +12,6 @@ I found no earlier public proposal that a planet explains these particular signa
 | [TIC 271650657](stars/TIC-271650657.md) | Strong | Three dips of about 0.12% last close to seven hours each. The pictures favour the bright star. Both periods fit. |
 | [TIC 315906324](stars/TIC-315906324.md) | Strong | Four dips keep time. The faint star 4.4 arcsec north is too dim to cause them. One dip is shallower than the others, and a closer hidden companion is still possible. |
 | [TIC 63476382](stars/TIC-63476382.md) | Strong | Six shallow dips keep time. Faint stars 4 to 10 arcsec away fit badly, but one at 8 arcsec isn't ruled out by position. Gaia's speeds keep it under about 12 Jupiters. |
-| [TIC 38518297](stars/TIC-38518297.md) | Strong | Eight shallow dips over seven years, one at every usable time. No neighbour fits. Each dip is weak by itself and their depths vary a lot. |
 | [TIC 122091852](stars/TIC-122091852.md) | Strong | Nine shallow dips keep time. A star 2.5 arcsec away looks like a distant giant, and the dips look too short to come from it, but no picture has separated the two during a dip. |
 | [TIC 414828178](stars/TIC-414828178.md) | Strong | Nine shallow dips keep time, and two versions of the TESS data agree. A sharp image shows no close companion and Gaia's speeds keep it under about 7 Jupiters. The star is active and every dip is weak by itself. |
 | [TIC 313452324](stars/TIC-313452324.md) | Strong | bright star; twin unlikely from its brightness |
@@ -23,11 +22,12 @@ I found no earlier public proposal that a planet explains these particular signa
 
 ### Promising but uncertain
 
-I think a planet is a plausible explanation for each of these four signals, but I'm still unsure what causes them.
+I think a planet is a plausible explanation for each of these five signals, but I'm still unsure what causes them.
 
 | Star | Current assessment | What I found |
 |---|---|---|
 | [LP 816-60](stars/LP-816-60.md) | Weak | The 11.85-day wobble in the star's speed is distinct from the [wider companion proposed earlier](stars/LP-816-60.md#an-earlier-candidate-farther-out). Activity on the star could still explain it. |
+| [TIC 38518297](stars/TIC-38518297.md) | Weak | Eight shallow dips over seven years, one at every usable time, and no neighbour fits. But their depths vary a lot, and our stricter check called the set too weak. |
 | [TIC 20491723](stars/TIC-20491723.md) | Weak | The wobble looks real, but the orbit depends on which observations are used. |
 | [KIC 6960377 (TIC 271537520)](stars/TIC-271537520.md) | Weak | The tiny dips in four years of Kepler data barely stand out from the noise. |
 | [HIP 72505 (TIC 349312336)](stars/TIC-349312336.md) | Weak | A 44-day orbit fits nearly as well as the three-year orbit and would imply a much heavier companion. |

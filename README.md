@@ -2,7 +2,7 @@
 
 With help from Claude, I searched public telescope data for planets around other stars. I looked for the dips in brightness and small wobbles in a star’s motion that orbiting planets can cause.
 
-This repository documents 43 systems from that search. For [10 strong and 8 weak candidates](OTHER-SEARCHES.md), I found no earlier public report proposing a planet to explain the signal.
+This repository documents 43 systems from that search. For [9 strong and 9 weak candidates](OTHER-SEARCHES.md), I found no earlier public report proposing a planet to explain the signal.
 
 I also came across candidates that others had already reported. I included only the [22 systems](PREVIOUSLY-REPORTED.md) where I could add something new, such as another transit, a narrower range of possible orbits or a limit on the companion’s mass.
 
@@ -13,8 +13,8 @@ I also came across candidates that others had already reported. I included only 
 | Assessment | Systems | Evidence |
 |---|---:|---|
 | [Very likely](ASSESSMENTS.md#very-likely) | 2 | Repeated transits and velocities agree on an orbit and a planetary mass. |
-| [Strong](ASSESSMENTS.md#strong) | 23 | Several checks favour a planet, with important questions still open. |
-| [Weak](ASSESSMENTS.md#weak) | 12 | A planet is possible, but the evidence is limited or ambiguous. |
+| [Strong](ASSESSMENTS.md#strong) | 22 | Several checks favour a planet, with important questions still open. |
+| [Weak](ASSESSMENTS.md#weak) | 13 | A planet is possible, but the evidence is limited or ambiguous. |
 | [Brown dwarf candidates](ASSESSMENTS.md#brown-dwarf-candidates) | 2 | The estimated mass favours a brown dwarf. |
 | [Probably not planets](ASSESSMENTS.md#probably-not-planets) | 4 | A stellar explanation fits better. |
 
